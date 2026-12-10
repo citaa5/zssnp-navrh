@@ -1,0 +1,3598 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>(připnutý článek) Základní škola Hradec Králové, tř.&nbsp;SNP&nbsp;694</title>
+  <meta name="description" content="Škola s&nbsp;důrazem na jazyky, individuální podporu žáků a&nbsp;spolupráci se zahraničními školami.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --color-navy: #14284B;
+      --color-text: #4A5873;
+      --color-border: #E4E7EE;
+      --color-warm: #F7F5F0;
+      --color-white: #FFFFFF;
+      --color-img-bg: #E9E6DF;
+      --color-underline: #7F8BA3;
+
+      --accent-blue: #00A5FF;
+      --accent-orange: #FF9624;
+      --accent-purple: #A15FFF;
+
+      --btn-primary: #C7361E;
+      --btn-primary-hover: #A92C17;
+
+      --font-sans: 'Figtree', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --container-max: 1160px;
+      --container-pad: 28px;
+      --section-gap: 120px;
+      --radius-pill: 999px;
+      --transition: 0.2s ease;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 1.125rem;
+      line-height: 1.6;
+      color: var(--color-text);
+      background-color: var(--color-white);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      background-color: var(--color-img-bg);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    h1, h2, h3, p, ul, blockquote, figure, address {
+      margin: 0;
+    }
+
+    address {
+      font-style: normal;
+    }
+
+    ul {
+      padding: 0;
+      list-style: none;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--color-navy);
+      outline-offset: 3px;
+    }
+
+    .site-footer :focus-visible {
+      outline-color: var(--color-white);
+    }
+
+    /* Přístupnost: přeskočit na obsah */
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 16px;
+      z-index: 1000;
+      padding: 12px 20px;
+      background-color: var(--color-navy);
+      color: var(--color-white);
+      font-weight: 700;
+      font-size: 1rem;
+      border-radius: var(--radius-pill);
+      transition: top var(--transition);
+    }
+
+    .skip-link:focus {
+      top: 16px;
+    }
+
+    /* Rozložení */
+    .container {
+      width: 100%;
+      max-width: calc(var(--container-max) + var(--container-pad) * 2);
+      margin-inline: auto;
+      padding-inline: var(--container-pad);
+    }
+
+    .section {
+      padding-block: var(--section-gap);
+    }
+
+    .section--warm {
+      background-color: var(--color-warm);
+    }
+
+    /* Typografie */
+    .eyebrow {
+      font-size: 0.875rem;
+      font-weight: 700;
+      line-height: 1.4;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--color-text);
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: clamp(2.25rem, 5vw, 3.625rem);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: var(--color-navy);
+    }
+
+    h2 {
+      font-size: clamp(1.875rem, 3.8vw, 2.875rem);
+      font-weight: 800;
+      line-height: 1.14;
+      letter-spacing: -0.02em;
+      color: var(--color-navy);
+    }
+
+    h3 {
+      font-size: clamp(1.375rem, 2.2vw, 1.75rem);
+      font-weight: 800;
+      line-height: 1.24;
+      letter-spacing: -0.01em;
+      color: var(--color-navy);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin-inline: auto;
+      margin-bottom: 64px;
+    }
+
+    /* Tlačítka */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 12px 28px;
+      border-radius: var(--radius-pill);
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1.2;
+      text-align: center;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: background-color var(--transition), color var(--transition), border-color var(--transition);
+    }
+
+    .btn--primary {
+      background-color: var(--btn-primary);
+      border-color: var(--btn-primary);
+      color: var(--color-white);
+    }
+
+    .btn--primary:hover {
+      background-color: var(--btn-primary-hover);
+      border-color: var(--btn-primary-hover);
+    }
+
+    .btn--dark {
+      background-color: var(--color-navy);
+      border-color: var(--color-navy);
+      color: var(--color-white);
+    }
+
+    .btn--dark:hover {
+      background-color: #213C6B;
+      border-color: #213C6B;
+    }
+
+    .btn--outline {
+      background-color: transparent;
+      border-color: var(--color-navy);
+      color: var(--color-navy);
+    }
+
+    .btn--outline:hover {
+      background-color: var(--color-navy);
+      color: var(--color-white);
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .text-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 44px;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--color-navy);
+      text-decoration: underline;
+      text-decoration-color: var(--color-underline);
+      text-decoration-thickness: 2px;
+      text-underline-offset: 5px;
+      transition: text-decoration-color var(--transition), gap var(--transition);
+    }
+
+    .text-link:hover {
+      text-decoration-color: var(--color-navy);
+      gap: 12px;
+    }
+
+    .text-link svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
+    /* 1. Horní lišta */
+    .topbar {
+      background-color: var(--color-white);
+      border-bottom: 1px solid var(--color-border);
+      font-size: 0.875rem;
+      color: var(--color-text);
+    }
+
+    .topbar__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      min-height: 44px;
+    }
+
+    .topbar__list {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
+    .topbar__list li {
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .topbar__list li + li::before {
+      content: "·";
+      color: #9AA6BC;
+      margin-inline: 4px;
+      user-select: none;
+    }
+
+    .topbar__link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding-inline: 6px;
+      font-weight: 500;
+      transition: color var(--transition);
+    }
+
+    .topbar__link:hover {
+      color: var(--color-navy);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    /* 2. Hlavička */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .site-header__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      min-height: 82px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      min-height: 48px;
+      flex-shrink: 1;
+      min-width: 0;
+    }
+
+    .brand__logo {
+      height: 46px;
+      width: auto;
+      background-color: transparent;
+    }
+
+    .brand__text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+      min-width: 0;
+    }
+
+    .brand__sub {
+      font-size: 0.8125rem;
+      font-weight: 500;
+      color: var(--color-text);
+    }
+
+    .brand__title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--color-navy);
+      letter-spacing: -0.01em;
+    }
+
+    .primary-nav {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .primary-nav__list {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .primary-nav__link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding-inline: 12px;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--color-navy);
+      border-radius: var(--radius-pill);
+      transition: background-color var(--transition);
+    }
+
+    .primary-nav__link:hover {
+      background-color: var(--color-warm);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .header-cta {
+      flex-shrink: 0;
+    }
+
+    .search-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+      border: 0;
+      border-radius: var(--radius-pill);
+      background-color: transparent;
+      color: var(--color-navy);
+      cursor: pointer;
+      transition: background-color var(--transition);
+    }
+
+    .search-toggle:hover,
+    .search-toggle[aria-expanded="true"] {
+      background-color: var(--color-warm);
+    }
+
+    .search-toggle svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .menu-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      min-width: 44px;
+      flex-shrink: 0;
+      padding: 8px 18px;
+      border-radius: var(--radius-pill);
+      border: 2px solid var(--color-navy);
+      background-color: var(--color-white);
+      color: var(--color-navy);
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color var(--transition), color var(--transition);
+    }
+
+    .menu-toggle:hover,
+    .menu-toggle[aria-expanded="true"] {
+      background-color: var(--color-navy);
+      color: var(--color-white);
+    }
+
+    /* Mobilní menu */
+    .mobile-menu {
+      display: none;
+      background-color: var(--color-white);
+      border-top: 1px solid var(--color-border);
+      padding-block: 20px 28px;
+      max-height: calc(100dvh - 75px);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+    }
+
+    .mobile-menu.is-open {
+      display: block;
+    }
+
+    .mobile-menu__search {
+      display: none;
+      margin-bottom: 20px;
+    }
+
+    .mobile-menu__nav {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      margin-bottom: 20px;
+    }
+
+    .mobile-menu__link {
+      display: flex;
+      align-items: center;
+      min-height: 48px;
+      padding-inline: 4px;
+      font-size: 1.125rem;
+      font-weight: 700;
+      color: var(--color-navy);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .mobile-menu__cta {
+      margin-bottom: 24px;
+    }
+
+    .mobile-menu__cta .btn {
+      width: 100%;
+    }
+
+    .mobile-menu__utility {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 4px 16px;
+      padding-top: 8px;
+    }
+
+    .mobile-menu__utility-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      font-size: 0.9375rem;
+      font-weight: 500;
+      color: var(--color-text);
+    }
+
+    /* Vyhledávání */
+    .search-panel {
+      display: none;
+      background-color: var(--color-white);
+      border-top: 1px solid var(--color-border);
+      padding-block: 28px 32px;
+      max-height: calc(100dvh - 75px);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+    }
+
+    .search-panel.is-open {
+      display: block;
+    }
+
+    .search-panel__inner {
+      max-width: 760px;
+    }
+
+    .search-form__label {
+      display: block;
+      margin-bottom: 10px;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--color-navy);
+    }
+
+    .search-form__row {
+      display: flex;
+      gap: 10px;
+    }
+
+    .search-form__input {
+      flex: 1;
+      min-width: 0;
+      min-height: 48px;
+      padding: 10px 18px;
+      border: 2px solid var(--color-navy);
+      border-radius: var(--radius-pill);
+      background-color: var(--color-white);
+      font-family: inherit;
+      font-size: 1rem;
+      color: var(--color-navy);
+    }
+
+    .search-form__input::placeholder {
+      color: var(--color-text);
+      opacity: 1;
+    }
+
+    .search-panel__popular {
+      margin-top: 24px;
+    }
+
+    .search-panel__popular .eyebrow {
+      margin-bottom: 6px;
+    }
+
+    .search-panel__list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0 24px;
+    }
+
+    .search-panel__link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--color-navy);
+      text-decoration: underline;
+      text-decoration-color: var(--color-underline);
+      text-decoration-thickness: 2px;
+      text-underline-offset: 5px;
+    }
+
+    .search-panel__link:hover {
+      text-decoration-color: var(--color-navy);
+    }
+
+    /* 3. Úvod */
+    .hero {
+      padding-bottom: 40px;
+    }
+
+    .hero__media {
+      width: 100%;
+      height: 72vh;
+      max-height: 720px;
+      min-height: 440px;
+      overflow: hidden;
+      background-color: var(--color-img-bg);
+    }
+
+    .hero__img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 40%;
+    }
+
+    .hero__card-wrap {
+      position: relative;
+      z-index: 2;
+      margin-top: -150px;
+    }
+
+    .hero__card {
+      max-width: 900px;
+      margin-inline: auto;
+      background-color: var(--color-white);
+      border-top: 6px solid var(--accent-blue);
+      padding: 52px 56px 36px;
+      box-shadow: 0 24px 60px rgba(20, 40, 75, 0.08);
+      text-align: center;
+    }
+
+    .hero__lead {
+      max-width: 660px;
+      margin: 20px auto 0;
+      font-size: clamp(1.125rem, 1.8vw, 1.3125rem);
+      line-height: 1.55;
+      color: var(--color-text);
+    }
+
+    .quick-links {
+      margin-top: 38px;
+      padding-top: 24px;
+      border-top: 1px solid var(--color-border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 24px;
+    }
+
+    .quick-links__item {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 44px;
+      padding-inline: 4px;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--color-navy);
+      transition: color var(--transition);
+    }
+
+    .quick-links__item:hover {
+      text-decoration: underline;
+      text-underline-offset: 5px;
+    }
+
+    /* Sezónní tlačítko: jen na mobilu, kde se skrývá tlačítko v hlavičce */
+    .quick-links__zapis {
+      display: none;
+    }
+
+    .quick-links__icon {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      color: var(--color-text);
+    }
+
+    /* 4. Proč k nám */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 48px;
+    }
+
+    .pillar {
+      padding-top: 28px;
+      border-top: 6px solid var(--accent-blue);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .pillar--orange {
+      border-top-color: var(--accent-orange);
+    }
+
+    .pillar--purple {
+      border-top-color: var(--accent-purple);
+    }
+
+    .pillar__num {
+      font-size: 0.875rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--color-text);
+      margin-bottom: 14px;
+    }
+
+    .pillar h3 {
+      margin-bottom: 16px;
+    }
+
+    .pillar p {
+      margin-bottom: 24px;
+      flex-grow: 1;
+    }
+
+    /* 5. Slovo ředitelky */
+    .director {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 64px;
+      align-items: center;
+      max-width: 980px;
+      margin-inline: auto;
+    }
+
+    .director__portrait {
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      background-color: var(--color-img-bg);
+      border: 1px solid var(--color-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--color-text);
+      flex-shrink: 0;
+    }
+
+    .director__quote {
+      font-size: clamp(1.25rem, 2vw, 1.5rem);
+      font-weight: 500;
+      line-height: 1.5;
+      color: var(--color-navy);
+      margin-bottom: 24px;
+    }
+
+    .director__author {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--color-text);
+      margin-bottom: 32px;
+    }
+
+    /* 6. Erasmus+ */
+    .erasmus {
+      position: relative;
+      min-height: 640px;
+      display: flex;
+      align-items: flex-end;
+      padding-block: 64px;
+      background-color: var(--color-img-bg);
+      overflow: hidden;
+    }
+
+    .erasmus__bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .erasmus__inner {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+    }
+
+    .erasmus__panel {
+      max-width: 580px;
+      background-color: var(--color-white);
+      border-top: 6px solid var(--accent-purple);
+      padding: 44px 48px;
+    }
+
+    .erasmus__panel h2 {
+      font-size: clamp(1.75rem, 3vw, 2.375rem);
+      margin-bottom: 18px;
+    }
+
+    .erasmus__panel p:not(.eyebrow) {
+      margin-bottom: 30px;
+    }
+
+    /* 7. Zápis do 1. tříd */
+    .enrollment {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .enrollment__content h2 {
+      margin-bottom: 20px;
+    }
+
+    .enrollment__content p:not(.eyebrow) {
+      margin-bottom: 34px;
+      max-width: 560px;
+    }
+
+    .enrollment__dates {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .date-tile {
+      background-color: var(--color-warm);
+      border-top: 6px solid var(--accent-orange);
+      padding: 32px 24px;
+      text-align: center;
+    }
+
+    .date-tile__day-num {
+      display: block;
+      font-size: clamp(2.75rem, 4vw, 3.5rem);
+      font-weight: 800;
+      line-height: 1;
+      color: var(--color-navy);
+      margin-bottom: 8px;
+    }
+
+    .date-tile__month {
+      display: block;
+      font-size: 1.0625rem;
+      font-weight: 700;
+      color: var(--color-navy);
+      margin-bottom: 16px;
+    }
+
+    .date-tile__weekday {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--color-text);
+      margin-bottom: 4px;
+    }
+
+    .date-tile__time {
+      display: block;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--color-navy);
+    }
+
+    /* 8. Z dění ve škole */
+    .news-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-bottom: 52px;
+    }
+
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 36px;
+    }
+
+    .news-card {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .news-card__link {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .news-card__media {
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background-color: var(--color-img-bg);
+      margin-bottom: 20px;
+    }
+
+    /* Aktualita bez fotky (nebo jen s letákem): dlaždice s logem místo oříznutého letáku */
+    .news-card__media--empty {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .news-card__logo {
+      height: 72px;
+      width: auto;
+      background-color: transparent;
+    }
+
+    /* Fotka na výšku: výřez z horní části, ať nezmizí hlavy */
+    .news-card__img--top {
+      object-position: 50% 20%;
+    }
+
+    .news-card__img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+
+    .news-card__link:hover .news-card__img {
+      transform: scale(1.03);
+    }
+
+    .news-card__tag {
+      font-size: 0.8125rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--color-text);
+      margin-bottom: 10px;
+    }
+
+    .news-card__title {
+      font-size: clamp(1.25rem, 1.8vw, 1.375rem);
+      font-weight: 800;
+      line-height: 1.3;
+      color: var(--color-navy);
+      transition: text-decoration-color var(--transition);
+    }
+
+    .news-card__link:hover .news-card__title {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    /* 9. Život na SNP */
+    .mosaic {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr 1fr;
+      grid-template-rows: repeat(2, 260px);
+      gap: 10px;
+      margin-bottom: 44px;
+    }
+
+    .mosaic__item {
+      overflow: hidden;
+      background-color: var(--color-img-bg);
+    }
+
+    .mosaic__item--large {
+      grid-row: span 2;
+    }
+
+    .mosaic__img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .mosaic-actions {
+      justify-content: center;
+    }
+
+    /* 10. Kontakt */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 48px;
+      border-top: 1px solid var(--color-border);
+      padding-top: 48px;
+    }
+
+    .contact-col__label {
+      font-size: 0.875rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--color-text);
+      margin-bottom: 14px;
+    }
+
+    .contact-col__main {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--color-navy);
+      line-height: 1.45;
+      margin-bottom: 10px;
+    }
+
+    .contact-col__list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .contact-col__link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      font-size: 1.125rem;
+      font-weight: 700;
+      color: var(--color-navy);
+      text-decoration: underline;
+      text-decoration-color: var(--color-underline);
+      text-decoration-thickness: 2px;
+      text-underline-offset: 5px;
+      transition: text-decoration-color var(--transition);
+    }
+
+    .contact-col__link:hover {
+      text-decoration-color: var(--color-navy);
+    }
+
+    /* 11. Patička */
+    .site-footer {
+      background-color: var(--color-navy);
+      color: #DCE3F0;
+      padding-top: 84px;
+      padding-bottom: 44px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 40px;
+      padding-bottom: 60px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .footer-col__heading {
+      font-size: 0.875rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--color-white);
+      margin-bottom: 16px;
+    }
+
+    .footer-col__list {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .footer-col__link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      min-width: 44px;
+      font-size: 0.9375rem;
+      font-weight: 500;
+      color: #DCE3F0;
+      transition: color var(--transition);
+    }
+
+    .footer-col__link:hover {
+      color: var(--color-white);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .footer-bottom {
+      padding-top: 28px;
+      font-size: 0.875rem;
+      color: #C4CFE3;
+    }
+
+    /* Responsivita */
+    @media (min-width: 1081px) {
+      .mobile-menu {
+        display: none !important;
+      }
+    }
+
+    @media (max-width: 1180px) {
+      .primary-nav__link {
+        padding-inline: 8px;
+        font-size: 0.9375rem;
+      }
+    }
+
+    @media (max-width: 1080px) {
+      .topbar,
+      .primary-nav {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .site-header__inner {
+        min-height: 74px;
+      }
+
+      .enrollment {
+        grid-template-columns: 1fr;
+        gap: 44px;
+      }
+    }
+
+    @media (max-width: 960px) {
+      .pillars-grid,
+      .news-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 44px;
+      }
+
+      .director {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        text-align: left;
+      }
+
+      .director__portrait {
+        width: 180px;
+        height: 180px;
+      }
+
+      .mosaic {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: 260px 200px 200px;
+      }
+
+      .mosaic__item--large {
+        grid-column: span 2;
+        grid-row: span 1;
+      }
+
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 720px) {
+      :root {
+        --section-gap: 80px;
+        --container-pad: 20px;
+      }
+
+      .section-header {
+        margin-bottom: 44px;
+      }
+
+      .header-cta {
+        display: none;
+      }
+
+      /* První obrazovka telefonu: nízká fotka, rychlé odkazy hned pod názvem */
+      .hero__media {
+        height: 36vh;
+        min-height: 200px;
+        max-height: 280px;
+      }
+
+      .hero__card-wrap {
+        margin-top: -48px;
+      }
+
+      .hero__card {
+        padding: 28px 20px 20px;
+      }
+
+      .hero .eyebrow {
+        display: none;
+      }
+
+      h1 {
+        font-size: 1.875rem;
+      }
+
+      .hero__lead {
+        margin-top: 12px;
+        font-size: 1rem;
+      }
+
+      .quick-links {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 4px 12px;
+        margin-top: 20px;
+        padding-top: 12px;
+        text-align: left;
+      }
+
+      .quick-links__zapis {
+        display: inline-flex;
+        grid-column: 1 / -1;
+        margin-top: 12px;
+      }
+
+      .erasmus {
+        min-height: auto;
+        display: block;
+        padding-block: 0;
+        background-color: var(--color-white);
+      }
+
+      .erasmus__bg {
+        position: static;
+        height: 300px;
+      }
+
+      .erasmus__inner {
+        margin-top: -40px;
+      }
+
+      .erasmus__panel {
+        padding: 32px 24px;
+      }
+
+      .enrollment__dates {
+        gap: 12px;
+      }
+
+      .date-tile {
+        padding: 24px 12px;
+      }
+
+      .mosaic {
+        grid-template-rows: 220px 160px 160px;
+      }
+
+      .footer-grid {
+        gap: 32px 20px;
+      }
+
+      .search-panel {
+        padding-block: 20px 24px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .brand__sub {
+        display: none;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .site-header__inner {
+        gap: 12px;
+      }
+
+      .menu-toggle {
+        padding: 8px 14px;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .brand {
+        gap: 10px;
+      }
+
+      .brand__logo {
+        height: 34px;
+      }
+
+      .brand__title {
+        font-size: 1.0625rem;
+      }
+    }
+
+    /* Pod 360 px se lupa do hlavičky nevejde: pole je první řádek rozbaleného menu */
+    @media (max-width: 359px) {
+      .search-toggle {
+        display: none;
+      }
+
+      .mobile-menu__search {
+        display: block;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+
+    /* ===== VARIANTA A – nástěnka pro rodiče ===== */
+    .hero--a {
+      padding-bottom: 24px;
+    }
+
+    .hero--a .hero__media {
+      height: 46vh;
+      max-height: 460px;
+      min-height: 340px;
+    }
+
+    .section--tight {
+      padding-block: 72px;
+    }
+
+    /* Co nás čeká */
+    .upcoming-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px 24px;
+      flex-wrap: wrap;
+      margin-bottom: 36px;
+    }
+
+    .upcoming {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+    }
+
+    .event {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      background-color: var(--color-white);
+      border-top: 6px solid var(--accent-blue);
+      padding: 24px 20px 24px;
+    }
+
+    .event--holiday { border-color: var(--accent-orange); }
+    .event--class { border-color: var(--accent-purple); }
+    .event--zapis { border-color: var(--btn-primary); }
+
+    .event__when {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .event__weekday {
+      font-size: 0.8125rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--color-text);
+    }
+
+    .event__date {
+      font-size: 2rem;
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.01em;
+      color: var(--color-navy);
+    }
+
+    .event__until {
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--color-navy);
+    }
+
+    .event__title {
+      font-size: 1.0625rem;
+      font-weight: 800;
+      line-height: 1.35;
+      color: var(--color-navy);
+    }
+
+    .event__who {
+      font-size: 0.9375rem;
+      line-height: 1.45;
+      color: var(--color-text);
+    }
+
+    /* Z dění ve škole: vybraný článek + 3 aktuality + pás fotek */
+    .news-a {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .feature__media {
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background-color: var(--color-img-bg);
+      margin-bottom: 22px;
+    }
+
+    .feature__img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .feature__title {
+      font-size: clamp(1.5rem, 2.6vw, 2rem);
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+      color: var(--color-navy);
+      margin-bottom: 12px;
+    }
+
+    .feature__perex {
+      margin-bottom: 8px;
+      max-width: 620px;
+    }
+
+    .news-list__item {
+      border-top: 1px solid #D9D5CC;
+    }
+
+    .news-list__item:last-child {
+      border-bottom: 1px solid #D9D5CC;
+    }
+
+    .news-row {
+      display: grid;
+      grid-template-columns: 132px 1fr;
+      gap: 20px;
+      align-items: center;
+      padding-block: 20px;
+    }
+
+    .news-row__media {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background-color: var(--color-img-bg);
+    }
+
+    .news-row__img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .news-row .news-card__tag {
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .news-row__title {
+      font-size: 1.125rem;
+      font-weight: 800;
+      line-height: 1.3;
+      color: var(--color-navy);
+    }
+
+    .news-row:hover .news-row__title {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .news-list__all {
+      margin-top: 24px;
+    }
+
+    .photo-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-top: 72px;
+    }
+
+    .photo-strip__item {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background-color: var(--color-img-bg);
+    }
+
+    .photo-strip__img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .photo-strip__footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px 24px;
+      margin-top: 24px;
+    }
+
+    .photo-strip__label {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--color-navy);
+    }
+
+    @media (max-width: 1080px) {
+      .upcoming {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+      .event {
+        display: grid;
+        grid-template-columns: 150px 1fr;
+        column-gap: 20px;
+        align-items: center;
+        border-top: 0;
+        border-left: 6px solid var(--accent-blue);
+        padding: 16px 20px;
+      }
+
+      .event--holiday { border-left-color: var(--accent-orange); }
+      .event--class { border-left-color: var(--accent-purple); }
+      .event--zapis { border-left-color: var(--btn-primary); }
+
+      .event__date {
+        font-size: 1.5rem;
+      }
+    }
+
+    @media (max-width: 960px) {
+      .news-a {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+
+      .photo-strip {
+        grid-template-columns: repeat(2, 1fr);
+        margin-top: 56px;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .hero--a .hero__media {
+        height: 24vh;
+        min-height: 150px;
+        max-height: 190px;
+      }
+
+      .section--tight {
+        padding-block: 44px 56px;
+      }
+
+      .event {
+        grid-template-columns: 104px 1fr;
+        column-gap: 14px;
+        padding: 14px 14px 14px 16px;
+      }
+
+      .event__weekday {
+        font-size: 0.75rem;
+        letter-spacing: 0.06em;
+      }
+
+      .event__date {
+        font-size: 1.375rem;
+      }
+
+      .event__until {
+        font-size: 0.875rem;
+      }
+
+      .event__title {
+        font-size: 1rem;
+      }
+
+      .event__who {
+        font-size: 0.875rem;
+      }
+
+      .news-row {
+        grid-template-columns: 104px 1fr;
+        gap: 14px;
+        padding-block: 16px;
+      }
+
+      .news-row__title {
+        font-size: 1.0625rem;
+      }
+    }
+
+    /* Dlaždice „Co nás čeká“: blok s datem má vždy místo i pro řádek „až …“, aby názvy akcí začínaly ve stejné výšce */
+    @media (min-width: 1081px) {
+      .event__when { min-height: 5.25rem; }
+    }
+
+    /* ===== Menu Pro rodiče / Škola (rozbalovací, s fotkou) ===== */
+    .primary-nav__link,
+    .brand__sub {
+      white-space: nowrap;
+    }
+
+    .primary-nav__toggle {
+      gap: 4px;
+      border: 0;
+      background: transparent;
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .primary-nav__toggle[aria-expanded="true"] {
+      background-color: var(--color-warm);
+    }
+
+    .chevron {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      transition: transform var(--transition);
+    }
+
+    [aria-expanded="true"] > .chevron {
+      transform: rotate(180deg);
+    }
+
+    .mega {
+      display: none;
+      border-top: 1px solid var(--color-border);
+      background-color: var(--color-white);
+      box-shadow: 0 24px 40px rgba(20, 40, 75, 0.10);
+      padding-block: 36px 40px;
+      max-height: calc(100dvh - 130px);
+      overflow-y: auto;
+    }
+
+    .mega.is-open {
+      display: block;
+    }
+
+    .mega__inner {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr 1fr 260px;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .mega__heading,
+    .mm-events-heading {
+      font-size: 0.8125rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--color-text);
+      margin-bottom: 8px;
+    }
+
+    .mega__link {
+      display: flex;
+      align-items: center;
+      min-height: 44px;
+      font-size: 1.0625rem;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--color-navy);
+    }
+
+    .mega__link:hover,
+    .mega__link:focus-visible {
+      text-decoration: underline;
+      text-decoration-color: var(--color-underline);
+      text-decoration-thickness: 2px;
+      text-underline-offset: 5px;
+    }
+
+    .mini-events {
+      margin: 0 0 12px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .mini-events li {
+      display: grid;
+      grid-template-columns: 92px 1fr;
+      gap: 12px;
+      padding-block: 10px;
+      border-bottom: 1px solid var(--color-border);
+      font-size: 0.9375rem;
+      line-height: 1.4;
+      color: var(--color-navy);
+    }
+
+    .mini-events time {
+      font-weight: 800;
+    }
+
+    /* Kontakty v menu: sekretariát velkým písmem */
+    .mega-contact__big {
+      display: flex;
+      align-items: center;
+      min-height: 44px;
+      font-size: 1.375rem;
+      font-weight: 800;
+      color: var(--color-navy);
+    }
+
+    .mega-contact__big:hover,
+    .mega-contact__big:focus-visible {
+      text-decoration: underline;
+      text-decoration-color: var(--color-underline);
+      text-decoration-thickness: 2px;
+      text-underline-offset: 5px;
+    }
+
+    .mega-contact__row {
+      margin-top: 8px;
+      font-size: 1rem;
+      line-height: 1.5;
+      color: var(--color-text);
+    }
+
+    /* Fotka v menu: mění se podle odkazu pod myší nebo fokusem, krátce se přiblíží (do 5 s, pak stojí) */
+    .mega__photo {
+      position: relative;
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      background-color: var(--color-img-bg);
+    }
+
+    .mega__img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transition: opacity 0.45s ease;
+    }
+
+    .mega__img--top {
+      object-position: 50% 20%;
+    }
+
+    .mega__img.is-active {
+      opacity: 1;
+      animation: mega-zoom 4.5s ease-out forwards;
+    }
+
+    @keyframes mega-zoom {
+      from { transform: scale(1); }
+      to { transform: scale(1.07); }
+    }
+
+    /* Mobilní menu: Pro rodiče otevřené, Škola zavřená */
+    .mm-toggle {
+      width: 100%;
+      justify-content: space-between;
+      border: 0;
+      border-bottom: 1px solid var(--color-border);
+      background: transparent;
+      font-family: inherit;
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .mm-panel {
+      padding: 4px 0 16px 12px;
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .mm-link {
+      display: flex;
+      align-items: center;
+      min-height: 44px;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--color-navy);
+    }
+
+    .mm-events-heading {
+      margin-top: 14px;
+    }
+
+    /* Co dělat, když… */
+    .howto {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0 40px;
+    }
+
+    .howto__item {
+      padding-block: 22px;
+      border-top: 1px solid var(--color-border);
+    }
+
+    .howto__q {
+      font-size: 1.125rem;
+      font-weight: 800;
+      line-height: 1.35;
+      margin-bottom: 6px;
+    }
+
+    .howto__a {
+      font-size: 1rem;
+      line-height: 1.55;
+    }
+
+    .howto__link {
+      font-weight: 700;
+      color: var(--color-navy);
+      text-decoration: underline;
+      text-decoration-color: var(--color-underline);
+      text-decoration-thickness: 2px;
+      text-underline-offset: 4px;
+    }
+
+    /* Pás aplikací a partnerů */
+    .logo-strip {
+      padding-block: 48px;
+      border-top: 1px solid var(--color-border);
+      background-color: var(--color-white);
+    }
+
+    .logo-strip__inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+
+    .logo-strip__group {
+      padding-bottom: 18px;
+      border-bottom: 4px solid var(--accent-blue);
+    }
+
+    .logo-strip__group--partners {
+      border-bottom-color: var(--accent-orange);
+    }
+
+    .logo-strip__label {
+      font-size: 0.8125rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--color-text);
+      margin-bottom: 10px;
+    }
+
+    .logo-strip__list {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 28px;
+    }
+
+    .logo-tile {
+      display: inline-flex;
+      align-items: center;
+      min-height: 56px;
+      font-size: 1.125rem;
+      font-weight: 800;
+      color: #5D6B85;
+      transition: color var(--transition);
+    }
+
+    .logo-tile:hover {
+      color: var(--color-navy);
+    }
+
+    .logo-tile img {
+      height: 44px;
+      width: auto;
+      background-color: transparent;
+      filter: grayscale(1);
+      opacity: 0.75;
+      transition: filter var(--transition), opacity var(--transition);
+    }
+
+    .logo-tile:hover img {
+      filter: none;
+      opacity: 1;
+    }
+
+    /* Zlom: s menu „Pro rodiče“ se hlavní menu vejde až od 1241 px */
+    @media (max-width: 1240px) {
+      .topbar,
+      .primary-nav,
+      .mega {
+        display: none !important;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .mobile-menu.is-open {
+        display: block !important;
+      }
+    }
+
+    @media (max-width: 960px) {
+      .howto {
+        grid-template-columns: 1fr;
+      }
+
+      .logo-strip__inner {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+    }
+
+    /* Přepínač jazyků */
+    .topbar__right { display: flex; align-items: center; gap: 16px; }
+    .lang-switch { padding-left: 16px; border-left: 1px solid var(--color-border); }
+    .lang-switch [aria-current] { color: var(--color-navy); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+    .mm-lang { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 16px 0 8px; padding: 0; list-style: none; }
+    .mm-lang a { display: flex; align-items: center; justify-content: center; min-height: 44px; padding-inline: 4px;
+      border: 1px solid var(--color-border); border-radius: 999px; font-size: 0.9375rem; font-weight: 600; color: var(--color-text); }
+    .mm-lang a[aria-current] { background: var(--color-navy); border-color: var(--color-navy); color: #fff; }
+    .mm-lang a { font-size: 0.875rem; }
+
+    /* Formátování (4. 12. 2026): „Co dělat“ navazuje na bílé „Z dění“ – oddělit čarou, menší mezera */
+    #co-delat-kdyz { padding-top: 0; }
+    #co-delat-kdyz > .container { border-top: 1px solid var(--color-border); padding-top: 64px; }
+    @media (max-width: 767px) { #co-delat-kdyz > .container { padding-top: 44px; } }
+    /* loga partnerů byla nečitelně malá */
+    .logo-tile img { height: 56px; opacity: 0.85; }
+
+    /* Rychlé odkazy: Bakaláři jako výrazné tlačítko (přihlašují se tam učitelé i rodiče) */
+    .quick-links { align-items: center; }
+    @media (min-width: 721px) { .quick-links { gap: 8px 12px; } }
+    .quick-links__item--hlavni { padding: 0 18px; border-radius: 999px; background: var(--color-navy); color: #fff; }
+    .quick-links__item--hlavni .quick-links__icon { color: #fff; }
+    .quick-links__item--hlavni:hover { color: #fff; }
+    @media (max-width: 720px) {
+      .quick-links__item--hlavni { grid-column: 1 / -1; justify-content: center; margin-bottom: 8px; }
+    }
+    /* Rychlé odkazy výrazněji (Filip 5. 12. 2026): ostatní jako světlé tlačítko s barevnou ikonou */
+    .quick-links__item { font-size: 1rem; font-weight: 700; }
+    .quick-links__item:not(.quick-links__item--hlavni) { padding: 0 16px; border-radius: 999px; background: #EAF0F8; }
+    .quick-links__item:not(.quick-links__item--hlavni):hover { background: #DCE6F3; text-decoration: none; }
+    .quick-links__icon { width: 20px; height: 20px; }
+    @media (min-width: 721px) {
+      .quick-links { gap: 8px; margin-inline: -28px; }
+      .quick-links__item { font-size: 0.9375rem; }
+      .quick-links__item:not(.quick-links__item--hlavni) { padding: 0 14px; }
+      .quick-links__item--hlavni { padding: 0 16px; }
+    }
+    @media (max-width: 720px) { .quick-links__item:not(.quick-links__item--hlavni) { border-radius: 16px; padding: 4px 12px; } }
+    .quick-links__item[href*="strava"] .quick-links__icon { color: var(--accent-orange); }
+    .quick-links__item[href="#bellhop"] .quick-links__icon { color: var(--accent-blue); }
+    .quick-links__item[href="#co-delat-kdyz"] .quick-links__icon { color: var(--accent-purple); }
+    .quick-links__item[href="#uredni-deska"] .quick-links__icon { color: var(--color-navy); }
+    /* Kontakt na úvodu: čtvrtý sloupec Fakturační údaje */
+    @media (min-width: 961px) { .contact-grid { grid-template-columns: repeat(4, 1fr); gap: 40px; } }
+    .contact-col__fakt { font-size: 1rem; line-height: 1.55; color: var(--color-navy); }
+    /* Mapy.cz a Google Mapy vedle sebe */
+    .map-links { display: flex; flex-wrap: wrap; gap: 4px 24px; }
+    /* Hlavička: text u loga se nesmí zmenšit pod menu (kritika Gemini 4. 12. 2026) */
+    @media (min-width: 1241px) {
+      .brand { flex-shrink: 0; }
+      .primary-nav__link { padding-inline: 9px; }
+    }
+
+    /* ===== GEMINI VERZE (5. 12. 2026) ===== */
+    /* menu bez fotek: tři stejné sloupce */
+    .mega__inner { grid-template-columns: repeat(3, 1fr); }
+    /* úvod: karta méně přes fotku, výřez výš (neřezat obličeje) */
+    .hero__card-wrap { margin-top: -80px; }
+    .hero__img { object-position: center 22%; }
+    @media (max-width: 720px) {
+      .hero--a .hero__media { height: 32vh; min-height: 210px; max-height: 250px; }
+      .hero__card-wrap { margin-top: -20px; }
+      .quick-links__zapis.btn--outline { background: #fff; }
+    }
+    .quick-links__item[href="#kontakt"] .quick-links__icon { color: var(--color-navy); }
+    /* Co dělat hned pod Co nás čeká (teplé pozadí) – vlastní odsazení; Aktuality pod ním oddělit čarou */
+    #co-delat-kdyz { padding-top: 72px; }
+    #co-delat-kdyz > .container { border-top: 0; padding-top: 0; }
+    #aktuality { padding-top: 0; }
+    #aktuality > .container { border-top: 1px solid var(--color-border); padding-top: 64px; }
+    .howto-more { margin-top: 28px; }
+    @media (max-width: 767px) { #co-delat-kdyz { padding-top: 44px; } #aktuality > .container { padding-top: 44px; } }
+    /* Kontakt: 3 sloupce */
+    @media (min-width: 961px) { .contact-grid { grid-template-columns: repeat(3, 1fr); } }
+    /* loga partnerů v patičce */
+    .footer-logos { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 28px 0 0; padding: 0; list-style: none; }
+    .footer-logo { display: flex; align-items: center; justify-content: center; height: 56px; padding: 6px 14px; border-radius: 8px; background: #fff; color: var(--color-navy); font-weight: 700; }
+    .footer-logo img { height: 44px; width: auto; }
+
+    /* Střídání článků v „Z dění ve škole“ */
+    .feature__swap { transition: opacity .35s ease; }
+    .news-a.is-fading .feature__swap, .news-a.is-fading .news-list { opacity: 0; }
+    .news-list { transition: opacity .35s ease; }
+    .rotator { display: flex; align-items: center; gap: 16px; margin-top: 20px; }
+    .rotator__dots { display: flex; gap: 4px; }
+    .rotator__dot { width: 44px; height: 44px; display: grid; place-items: center; border: 0; background: none; cursor: pointer; padding: 0; }
+    .rotator__dot::before { content: ""; width: 28px; height: 6px; border-radius: 3px; background: #D9D5CC; }
+    .rotator__dot[aria-current="true"]::before { background: var(--accent-blue); }
+    .rotator__pause { min-height: 44px; padding: 0 16px; border: 1px solid var(--color-border); border-radius: 999px; background: #fff;
+      font: inherit; font-size: .875rem; font-weight: 700; color: var(--color-navy); cursor: pointer; }
+    @media (prefers-reduced-motion: reduce) { .feature__swap, .news-list { transition: none; } }
+    .feature__media { position: relative; }
+    .rotator[hidden] { display: none; }
+    .pin-badge { position: absolute; top: 14px; left: 14px; padding: 6px 14px; border-radius: 999px; background: var(--accent-red, #C8102E);
+      color: #fff; font-size: .875rem; font-weight: 800; letter-spacing: .02em; }
+
+    /* Výstražný pruh (akutní oznámení) */
+    .alert-bar { background: #FFD23F; color: var(--color-navy); }
+    .alert-bar[hidden] { display: none; }
+    .alert-bar__inner { display: flex; align-items: center; gap: 12px; min-height: 52px; padding-block: 8px; }
+    .alert-bar__icon { flex: none; width: 22px; height: 22px; }
+    .alert-bar__text { margin: 0; flex: 1; font-size: .9375rem; line-height: 1.45; }
+    .alert-bar__link { color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; margin-left: 6px; white-space: nowrap; }
+    .alert-bar__close { flex: none; width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 999px;
+      background: transparent; color: inherit; cursor: pointer; }
+    .alert-bar__close:hover { background: rgba(0,0,0,.08); }
+    .alert-bar__close svg { width: 20px; height: 20px; }
+
+    /* ===== KRITIKA DESIGNU (6. 12. 2026) ===== */
+    /* velký článek v rotaci: pevná výška textu, ať stránka neposkakuje */
+    .feature__title { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; min-height: 2.4em; }
+    .feature__perex { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; line-height: 1.6; min-height: 4.8em; }
+    /* všechny nadpisy sekcí vlevo */
+    .section-header { text-align: left; margin-inline: 0; }
+    /* nejmenší písmo 14 px */
+    .brand__sub, .news-card__tag, .event__weekday, .mega__heading, .mm-events-heading { font-size: .875rem; }
+    /* patička: sloupec Kontakt */
+    .footer-col__text { margin: 8px 0 0; font-size: .9375rem; line-height: 1.5; color: #DCE3F0; }
+
+    /* ===================== VERZE 5 (Filip 6. 12. 2026): barevnější a modernější vzhled =====================
+       Barvy jen z loga školy (modrá, oranžová, fialová, červená) + tmavě modrá. Zelená ne.
+       Syté barvy loga jen na plochy a proužky; na text tmavší odstíny (kontrast ≥ 4,5 : 1 na bílé i na světlých plochách). */
+    :root {
+      --ink-blue: #0066A6;    /* text: 6,1 : 1 na bílé */
+      --ink-orange: #A14D00;  /* 5,9 : 1 */
+      --ink-purple: #6A2FD0;  /* 7,2 : 1 */
+      --tint-blue: #E6F4FF;
+      --tint-orange: #FFF1E0;
+      --tint-purple: #F2EAFF;
+      --radius-card: 20px;
+      --shadow-1: 0 1px 2px rgba(20, 40, 75, .06), 0 10px 28px rgba(20, 40, 75, .08);
+      --shadow-2: 0 2px 6px rgba(20, 40, 75, .08), 0 24px 56px rgba(20, 40, 75, .16);
+      /* proužky z loga: ostré přechody, ne duhový gradient */
+      --pruhy: linear-gradient(90deg, var(--accent-blue) 0 25%, var(--accent-orange) 25% 50%, var(--accent-purple) 50% 75%, var(--btn-primary) 75% 100%);
+    }
+
+    /* nadpisy sekcí: barevný štítek s tečkou */
+    .eyebrow { display: inline-flex; align-items: center; gap: 10px; }
+    .eyebrow::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: currentColor; flex: none; }
+    #co-nas-ceka .eyebrow, #kontakt .eyebrow { color: var(--ink-blue); }
+    #co-delat-kdyz .eyebrow { color: var(--ink-purple); }
+    #proc-k-nam .eyebrow { color: var(--ink-orange); }
+
+    /* úvodní karta: proužky z loga místo modré čáry, zaoblení */
+    .hero__card { border-top: 0; border-radius: 28px; position: relative; overflow: hidden; box-shadow: var(--shadow-2); padding-bottom: 44px; }
+    .hero__card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 8px; background: var(--pruhy); }
+
+    /* rychlé odkazy: 5 dlaždic vedle sebe */
+    .tiles { display: grid; grid-template-columns: 1.3fr repeat(4, 1fr); gap: 14px; margin-top: 22px; }
+    .tile { position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 6px;
+            min-height: 132px; padding: 20px 20px 18px; border-radius: var(--radius-card); background: var(--color-warm);
+            color: var(--color-navy); transition: transform .18s ease, box-shadow .18s ease; }
+    .tile:hover { transform: translateY(-3px); box-shadow: var(--shadow-1); }
+    .tile__kicker { font-size: .875rem; font-weight: 700; line-height: 1.3; }
+    .tile__title { font-size: clamp(1.375rem, 2vw, 1.75rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.01em; margin-top: auto; }
+    .tile__go { font-size: .9375rem; font-weight: 700; }
+    .tile--bakalari { background: var(--color-navy); color: #fff; }
+    .tile--bakalari .tile__kicker { color: #BFE6FF; }
+    .tile--bakalari .tile__go { color: var(--accent-orange); }       /* 6,7 : 1 na tmavě modré */
+    .tile--bakalari:focus-visible { outline-color: var(--color-navy); }
+    .tile--strava { background: var(--tint-orange); }  .tile--strava .tile__kicker { color: var(--ink-orange); }
+    .tile--bellhop { background: var(--tint-blue); }   .tile--bellhop .tile__kicker { color: var(--ink-blue); }
+    .tile--navody { background: var(--tint-purple); }  .tile--navody .tile__kicker { color: var(--ink-purple); }
+    .tile--kontakt { background: var(--color-warm); }  .tile--kontakt .tile__kicker { color: var(--color-text); }
+    .hero__card-wrap .quick-links__zapis { display: none; }
+    .tiles-zapis { display: none; }
+    @media (max-width: 960px) {
+      .tiles { grid-template-columns: repeat(2, 1fr); }
+      .tile--bakalari { grid-column: 1 / -1; min-height: 112px; }
+      .tile { min-height: 104px; padding: 16px; }
+    }
+    @media (max-width: 720px) {
+      .tiles-zapis { display: flex; justify-content: center; margin-top: 16px; }   /* sezónní Zápis jen na mobilu, jako dosud */
+    }
+
+    /* Co nás čeká: světle modrá plocha, karty zaoblené se stínem, datum v barvě typu */
+    #co-nas-ceka { background: var(--tint-blue); }
+    .event { border-top: 0; border-radius: 18px; position: relative; overflow: hidden; box-shadow: var(--shadow-1); padding-top: 30px; }
+    .event::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 6px; background: var(--accent-blue); }
+    .event--holiday::before { background: var(--accent-orange); }
+    .event--class::before { background: var(--accent-purple); }
+    .event--zapis::before { background: var(--btn-primary); }
+    .event__date { color: var(--ink-blue); }
+    .event--holiday .event__date { color: var(--ink-orange); }
+    .event--class .event__date { color: var(--ink-purple); }
+    .event--zapis .event__date { color: var(--btn-primary); }
+
+    /* Z dění ve škole: hned pod Co nás čeká, zaoblené fotky, štítky jako barevné pilulky */
+    #aktuality { padding-top: 96px; }
+    #aktuality > .container { border-top: 0; padding-top: 0; }
+    .feature__media, .news-row__media, .photo-strip__item { border-radius: 16px; overflow: hidden; }
+    .news-card__tag { display: inline-block; padding: 4px 12px; border-radius: 999px; background: var(--tint-blue); color: var(--ink-blue); font-weight: 700; }
+
+    /* Co dělat, když…: níž na stránce, fialová plocha, bílé karty */
+    #co-delat-kdyz { padding-block: 88px; background: var(--tint-purple); }
+    #co-delat-kdyz > .container { border-top: 0; padding-top: 0; }
+    .howto { gap: 16px; }
+    .howto__item { border-top: 0; background: #fff; border-radius: 18px; padding: 22px 24px; box-shadow: var(--shadow-1); }
+
+    /* Zápis: tmavě modrá plocha s oranžovými termíny – nejvýraznější pás stránky (jen leden–duben) */
+    #zapis { background: var(--color-navy); color: #DCE3F0; position: relative; }
+    #zapis::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 6px; background: var(--pruhy); }
+    #zapis h2 { color: #fff; }
+    #zapis .eyebrow { color: var(--accent-orange); }
+    #zapis .btn--primary { background: var(--accent-orange); border-color: var(--accent-orange); color: var(--color-navy); }
+    #zapis .btn--primary:hover { background: #FFAD52; border-color: #FFAD52; }
+    #zapis .btn--outline { color: #fff; border-color: rgba(255, 255, 255, .6); background: transparent; }
+    #zapis .btn--outline:hover { background: rgba(255, 255, 255, .12); color: #fff; }
+    #zapis :focus-visible { outline-color: #fff; }
+    .date-tile { background: #fff; border-top: 0; border-radius: 20px; position: relative; overflow: hidden; }
+    .date-tile::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 6px; background: var(--accent-orange); }
+    .date-tile__day-num { color: var(--ink-orange); }
+
+    /* Proč k nám: pilíře jako barevné karty s velkým číslem */
+    .pillars-grid { gap: 20px; }
+    .pillar { border-top: 0; padding: 32px 30px; border-radius: 24px; background: var(--tint-blue); }
+    .pillar--orange { background: var(--tint-orange); }
+    .pillar--purple { background: var(--tint-purple); }
+    .pillar__num { font-size: 2.75rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1; color: var(--ink-blue); }
+    .pillar--orange .pillar__num { color: var(--ink-orange); }
+    .pillar--purple .pillar__num { color: var(--ink-purple); }
+
+    /* patička: proužky z loga nahoře */
+    .site-footer { position: relative; }
+    .site-footer::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 6px; background: var(--pruhy); }
+
+    /* tlačítka: jemný posun při najetí */
+    .btn { transition: transform .18s ease, background-color .2s ease, color .2s ease; }
+    .btn:hover { transform: translateY(-1px); }
+
+    /* vyskakovací důležitá zpráva */
+    .notice { width: min(560px, calc(100% - 32px)); max-height: calc(100dvh - 32px); padding: 0; border: 0; border-radius: 24px;
+              color: var(--color-text); background: #fff; box-shadow: 0 30px 80px rgba(20, 40, 75, .35); overflow: auto; }
+    .notice::backdrop { background: rgba(20, 40, 75, .62); backdrop-filter: blur(3px); }
+    .notice__stripe { height: 8px; background: var(--btn-primary); }
+    .notice__body { padding: 32px 32px 28px; }
+    .notice__badge { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px;
+                     background: #FDECE8; color: #A92C17; font-size: .875rem; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; }
+    .notice__badge svg { width: 18px; height: 18px; flex: none; }
+    .notice h2 { font-size: clamp(1.5rem, 4vw, 1.875rem); margin: 18px 0 12px; }
+    .notice p { font-size: 1.0625rem; }
+    .notice__date { margin-top: 12px; font-size: .9375rem; }
+    .notice__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+    .notice__actions .btn { min-height: 48px; }
+    @media (max-width: 520px) { .notice__body { padding: 26px 22px 22px; } .notice__actions .btn { flex: 1 1 100%; justify-content: center; } }
+
+    /* opravy po prvním renderu */
+    .tile { padding-right: 44px; }
+    .tile__go { position: absolute; top: 18px; right: 18px; font-size: 1.125rem; }
+    .news-card__tag { width: fit-content; justify-self: start; align-self: flex-start; }
+    @media (max-width: 720px) {
+      .event { border-left-width: 0; }
+      .hero__card { padding-bottom: 28px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) { .tile, .btn { transition: none; } .tile:hover, .btn:hover { transform: none; } }
+    @media (max-width: 767px) { #aktuality { padding-top: 64px; } #co-delat-kdyz { padding-block: 56px; } }
+
+    /* ===== opravy po kritice grafiky (KRITIKA-grafiky-verze5.md, 6. 12. 2026) ===== */
+    /* zaoblení jen ve dvou velikostech: velké bloky 24 px, karty a fotky 16 px */
+    :root { --radius-l: 24px; --radius-m: 16px; --radius-card: var(--radius-m); }
+    .hero__card, .pillar, .notice { border-radius: var(--radius-l); }
+    .event, .howto__item, .date-tile, .feature__media, .news-row__media, .photo-strip__item { border-radius: var(--radius-m); }
+    /* úvodní karta stejně široká jako dlaždice pod ní a text vlevo jako ve všech sekcích */
+    .hero__card { max-width: none; text-align: left; padding: 48px 56px 44px; }
+    .hero__lead { margin-inline: 0; }
+    /* proužky všude stejně silné (6 px) */
+    .hero__card::before, .notice__stripe { height: 6px; }
+    /* odstup dlaždic od modrého pásu „Co nás čeká“ */
+    .hero--a { padding-bottom: 56px; }
+    /* štítky článků: když se na mobilu zalomí, nevypadají jako rozteklá pilulka */
+    .news-card__tag { border-radius: 8px; letter-spacing: .06em; }
+    /* velký článek: nadpis a perex bez rezervy (dělala díru mezi nimi); stejnou výšku drží skript na celém bloku */
+    .feature__title, .feature__perex { min-height: 0; }
+    /* jednotný rytmus sekcí: 96 px na počítači, 56 px na mobilu („Co nás čeká“ hned pod úvodem zůstává těsnější) */
+    #aktuality, #co-delat-kdyz, #zapis, #proc-k-nam, #kontakt { padding-block: 96px; }
+    /* Zápis: tři tlačítka se vejdou na jeden řádek */
+    @media (min-width: 1081px) { .enrollment { grid-template-columns: 1.5fr .8fr; gap: 48px; } }
+    @media (max-width: 767px) {
+      #aktuality, #co-delat-kdyz, #zapis, #proc-k-nam, #kontakt { padding-block: 56px; }
+      .hero--a { padding-bottom: 40px; }
+    }
+    @media (max-width: 720px) {
+      .hero__card { padding: 30px 20px 26px; }
+      .pillar { padding: 26px 22px; }
+      .pillar__num { font-size: 2.25rem; }
+    }
+    @media (max-width: 520px) {
+      #zapis .btn-group .btn { flex: 1 1 100%; justify-content: center; }
+    }
+
+    /* ===== druhé čtení grafiky (6. 12. 2026) ===== */
+    /* úvodní karta na počítači: název vlevo, věta vpravo – karta je plná a nižší, dlaždice se vejdou na první obrazovku */
+    @media (min-width: 961px) {
+      .hero__card { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: 64px; padding: 40px 56px 36px; }
+      .hero__lead { margin-top: 0; max-width: 560px; }
+    }
+    /* nízká okna (notebook 1366 × 768 má na stránku asi 650 px): nižší fotka, ať jsou dlaždice vidět bez rolování */
+    @media (min-width: 961px) and (max-height: 760px) {
+      .hero--a .hero__media { height: 38vh; min-height: 250px; }
+    }
+    /* tečky rotace: neaktivní měly kontrast 1,4 : 1, teď 3,4 : 1 */
+    .rotator__dot::before { background: var(--color-underline); }
+    .rotator__dot[aria-current="true"]::before { background: var(--ink-blue); }
+    /* Kontakt: telefon a e-mail stejně velké a ve stejné výšce jako adresa a datová schránka vedle */
+    .contact-col__link { font-size: 1.25rem; line-height: 1.45; }
+    .contact-col__list { margin-top: -7.5px; }
+    /* barvy mimo logo: výstražný pruh byl žlutý (#FFD23F), štítek „Připnuto“ měl jinou červenou (#C8102E) než zbytek webu */
+    .alert-bar { background: var(--accent-orange); }
+    .pin-badge { background: var(--btn-primary); }
+
+    /* ===== SMĚR A „Barva = téma“ (Filip 6. 12. 2026) =====
+       fialová = pomoc · oranžová = zápis · modrá = kalendář a dění · červená jen výstrahy · tmavě modrá v kalendáři = volno */
+    /* zápis oranžově všude: tlačítko v hlavičce, v mobilním menu i na mobilu pod dlaždicemi */
+    .btn--primary, .tiles-zapis .btn { background-color: var(--accent-orange); border-color: var(--accent-orange); color: var(--color-navy); }
+    .btn--primary:hover, .tiles-zapis .btn:hover { background-color: #FFAD52; border-color: #FFAD52; color: var(--color-navy); }
+    /* kalendář: akce modře, volno tmavě modře (oranžová už patří zápisu), zápis oranžově */
+    .event--class::before { background: var(--accent-blue); }
+    .event--class .event__date { color: var(--ink-blue); }
+    .event--holiday::before { background: var(--color-navy); }
+    .event--holiday .event__date { color: var(--color-navy); }
+    .event--zapis::before { background: var(--accent-orange); }
+    .event--zapis .event__date { color: var(--ink-orange); }
+    /* dlaždice: denní provoz modře (Jídelníček už není oranžový), pomoc fialově, Kontakty neutrální */
+    .tile--strava { background: var(--tint-blue); }
+    .tile--strava .tile__kicker { color: var(--ink-blue); }
+    .tile--bakalari .tile__go { color: #BFE6FF; }
+    /* pilíře: bílé karty s modrým proužkem jako karty akcí, bez čísel 01–03 */
+    .pillar, .pillar--orange, .pillar--purple { background: #fff; position: relative; overflow: hidden;
+                                                border: 1px solid var(--color-border); box-shadow: var(--shadow-1); padding-top: 38px; }
+    .pillar::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 6px; background: var(--accent-blue); }
+    .pillar__num { display: none; }
+    #proc-k-nam .eyebrow { color: var(--color-text); }
+    /* výstrahy červeně: pruh nahoře (bílý text 5,3 : 1); „Připnuto“ výstraha není, proto tmavě modrá */
+    .alert-bar { background: var(--btn-primary); color: #fff; }
+    .alert-bar :focus-visible { outline-color: #fff; }
+    .alert-bar__close { color: #fff; }
+    .pin-badge { background: var(--color-navy); }
+    @media (max-width: 720px) { .pillar, .pillar--orange, .pillar--purple { padding-top: 32px; } }
+
+    /* ===== B a D (Filip 6. 12. 2026) =====
+       B: prostrkané verzálky jen v patičce, u rubrik článků a u jediného štítku „Školní rok“;
+          dny v kalendáři, popisky v Kontaktu a dny u zápisu běžným písmem */
+    .event__weekday, .contact-col__label, .date-tile__weekday { text-transform: none; letter-spacing: 0; }
+    .event__weekday { font-size: .9375rem; font-weight: 600; }
+    .contact-col__label { font-size: .9375rem; }
+    /* D: řez 800 jen H1, H2 a velké číslice dat; ostatní nadpisy a štítky 700 */
+    h3, .brand__title, .tile__title, .event__title, .feature__title, .news-row__title, .news-card__title,
+    .photo-strip__label, .howto__q, .mini-events time, .mega-contact__big, .logo-tile, .pin-badge, .notice__badge { font-weight: 700; }
+
+    /* ===== loga a značky v dlaždicích (Filip 7. 12. 2026) =====
+       logo vlevo (64 px), vedle název a pod ním popisek; dlaždice bílé, barva tématu jen okraj a popisek;
+       Bakaláři zůstávají tmavě modré = nejvýraznější. Šipky pryč, vedle loga na ně není místo. */
+    .tiles { grid-template-columns: repeat(5, 1fr); gap: 12px; }
+    .tile { flex-direction: row; align-items: center; justify-content: flex-start; gap: 12px; min-height: 108px;
+            padding: 18px 14px 16px; border: 1px solid var(--color-border); box-shadow: var(--shadow-1); overflow: hidden; }
+    .tile, .tile--strava, .tile--bellhop, .tile--navody, .tile--kontakt { background: #fff; }
+    .tile { border: 2px solid #A6E0FF; }                    /* 35 % modré z loga */
+    .tile--navody { border-color: #DEC7FF; }                /* 35 % fialové z loga */
+    .tile--kontakt { border-color: var(--color-border); }
+    .tile--bakalari { background: var(--color-navy); border-color: var(--color-navy); }
+    .tile:hover { box-shadow: var(--shadow-2); }
+    .tile__mark { flex: none; display: grid; place-items: center; width: 64px; height: 64px; }
+    .tile__mark img, .tile__mark svg { display: block; width: 64px; height: 64px; }
+    .tile__mark img { object-fit: contain; background: none; }
+    /* Bakaláři: jednobarevný symbol poskytovatele, na tmavě modré bíle (Filip 7. 12. 2026) */
+    .tile__mark--bakalari img { filter: brightness(0) invert(1); }
+    .tile__text { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+    .tile__title { margin-top: 0; font-size: 1.1875rem; line-height: 1.15; }
+    .tile__kicker { font-weight: 600; }
+    @media (max-width: 1200px) {
+      .tiles { grid-template-columns: repeat(6, 1fr); }
+      .tile { grid-column: span 2; }
+      .tile--navody, .tile--kontakt { grid-column: span 3; }
+    }
+    @media (max-width: 960px) {
+      .tiles { grid-template-columns: repeat(2, 1fr); }
+      .tile, .tile--navody, .tile--kontakt { grid-column: auto; min-height: 96px; padding: 16px 14px 14px; }
+      .tile--bakalari { grid-column: 1 / -1; min-height: 96px; }
+    }
+    @media (max-width: 560px) {
+      .tiles { grid-template-columns: 1fr; gap: 10px; }
+      .tile, .tile--bakalari, .tile--navody, .tile--kontakt { min-height: 80px; padding: 14px 16px 12px; gap: 14px; }
+      .tile__mark, .tile__mark img, .tile__mark svg { width: 52px; height: 52px; }
+      .tile__title { font-size: 1.25rem; }
+      .tile__text { gap: 2px; }
+    }
+
+    /* ===== větší úvodní fotka (Filip 7. 12. 2026) =====
+       výška se řídí oknem: fotka co největší, ale dlaždice pod kartou zůstávají vidět bez rolování
+       (hlavička 128 + karta a dlaždice asi 320 px → na fotku zbývá výška okna − 330 px) */
+    @media (min-width: 961px) {
+      .hero--a .hero__media { height: calc(100vh - 330px); min-height: 400px; max-height: 620px; }   /* nejmíň 400 px: Filip 8. 12. 2026, na notebooku byla fotka malá */
+    }
+    @media (max-width: 720px) {
+      .hero--a .hero__media { height: 40vh; min-height: 240px; max-height: 320px; }   /* 250 px zkoušeno 8. 12. 2026, Filip: fotka má být velká, vráceno */
+    }
+
+    /* ===== sada malých úprav po revizi Gemini (Filip 8. 12. 2026, GEMINI-revize-kodu-verze5.md) ===== */
+    /* bod 3: karty akcí a návodů nejsou klikací → bez stínu, jen linka (ať se liší od dlaždic) */
+    .event, .howto__item { box-shadow: none; border: 1px solid rgba(20, 40, 75, .10); }
+    /* bod 4: po skoku na kotvu nesmí nadpis sekce skončit pod přilepenou hlavičkou
+       (změřeno: na mobilu hlavička končí na 75 px a nadpis byl na 56 px; na počítači odstup jen 13 px) */
+    section[id] { scroll-margin-top: 16px; }
+    @media (max-width: 767px) { section[id] { scroll-margin-top: 44px; } }
+    /* bod 5: lehčí stín karet (proužky nahoře zůstávají, nesou barvu tématu) */
+    :root { --shadow-1: 0 1px 2px rgba(20, 40, 75, .05), 0 4px 12px rgba(20, 40, 75, .06); }
+    /* bod 7: vyvážené lámání nadpisů, odstavce bez osamoceného slova, časy zápisu stejně širokými číslicemi */
+    h1, h2, h3, .howto__q, .event__title, .feature__title, .news-row__title { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    .date-tile__time { font-variant-numeric: tabular-nums; }
+    /* bod 12: čtyřbarevný proužek jen na úvodní kartě a nad patičkou, nad pásem Zápisu ne */
+    #zapis::before { content: none; }
+    /* šířka 320 px: sloupce „Z dění ve škole“ se nesmí roztáhnout přes okraj (přečnívaly o 5 px už ve verzi 4) */
+    .news-a > * { min-width: 0; }
+    .rotator { flex-wrap: wrap; row-gap: 4px; }
+
+    /* ===== VERZE 6 (10. 12. 2026): horní lišta a úvod podle principu gjkt.cz (ANALYZA-gjkt-uvod.md) ===== */
+    .sr-only6 { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+    /* horní lišta: tmavě modrá z loga, proužek ze čtyř barev loga dole */
+    .topbar6 { position: relative; background: var(--color-navy); color: #fff; font-size: .9375rem; }
+    .topbar6::after { content: ""; position: absolute; inset: auto 0 0 0; height: 4px; background: var(--pruhy); }
+    .topbar6__inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 52px; padding-bottom: 4px; }
+    .topbar6__right { display: flex; align-items: center; gap: 8px; }
+    .topbar6__list { display: flex; align-items: center; margin: 0; padding: 0; list-style: none; }
+    .topbar6__link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding-inline: 10px; border-radius: 8px;
+                     color: #fff; font-weight: 600; text-decoration: none; white-space: nowrap; }
+    .topbar6__link:hover { text-decoration: underline; text-underline-offset: 4px; }
+    .topbar6__link svg { width: 18px; height: 18px; flex: none; fill: currentColor; }
+    .topbar6__icon { justify-content: center; width: 44px; padding-inline: 0; }
+    .topbar6__first { margin-left: 8px; padding-left: 8px; border-left: 1px solid rgba(255, 255, 255, .35); }
+    .topbar6__lang { padding-left: 8px; border-left: 1px solid rgba(255, 255, 255, .35); }
+    .topbar6 :focus-visible { outline: 3px solid #fff; outline-offset: -3px; }
+    @media (max-width: 1240px) { .topbar6__wide { display: none; } }          /* úřední deska a jazyky jsou v mobilním menu */
+    @media (max-width: 720px) {
+      .topbar6 { font-size: .875rem; }
+      .topbar6__inner { gap: 4px; min-height: 48px; }
+      .topbar6__mid { display: none; }                                          /* Bakaláři a jídelna = dlaždice pod fotkou */
+      .topbar6__link { padding-inline: 6px; }
+      .topbar6__icon { padding-inline: 0; }
+      .topbar6__mailtext { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+      .topbar6__mail { justify-content: center; width: 44px; padding-inline: 0; }
+    }
+
+    /* úvod: střídající se snímky */
+    .slides { position: relative; --prekryv: 80px; }
+    .slides__track, .slide { position: absolute; inset: 0; }
+    .slide { opacity: 0; visibility: hidden; transition: opacity .9s ease, visibility 0s linear .9s; }
+    .slide.is-active { opacity: 1; visibility: visible; transition: opacity .9s ease; }
+    .slide .hero__img { display: block; }
+    .slide__wrap { position: absolute; inset: 0 0 var(--prekryv) 0; display: flex; align-items: center; padding-top: 48px; }
+    .slide__wrap > .container { width: 100%; }
+    /* tvar z loga: tělo postavičky (list – dva rohy kulaté, dva ostré) a nad ním oválná hlava */
+    .slide__label { position: relative; display: inline-flex; flex-direction: column; gap: 8px; margin: 0; max-width: min(560px, 100%);
+                    padding: 26px 48px 30px 36px; border-radius: 64px 14px 64px 14px; background: var(--tvar); color: var(--tvar-text);
+                    box-shadow: 0 2px 6px rgba(20, 40, 75, .12), 0 18px 44px rgba(20, 40, 75, .22); }
+    .slide__label::before { content: ""; position: absolute; left: 34px; top: -66px; width: 46px; height: 54px; border-radius: 50%;
+                            background: var(--hlava); transform: rotate(-16deg); box-shadow: 0 8px 20px rgba(20, 40, 75, .18); }
+    .slide__word { font-size: clamp(2.75rem, 5.4vw, 4.75rem); font-weight: 800; line-height: 1; letter-spacing: -.02em; }
+    .slide__sub { font-size: clamp(1.0625rem, 1.5vw, 1.3125rem); font-weight: 700; line-height: 1.3; }
+    /* barvy loga: syté plochy; text tmavě modrý na světlejších, bílý na fialové (fialová z loga je pro text moc světlá → tmavší odstín jako jinde na webu) */
+    .slide--modra    { --tvar: var(--accent-blue);   --hlava: var(--accent-blue);   --tvar-text: var(--color-navy); }
+    .slide--fialova  { --tvar: var(--ink-purple);    --hlava: var(--accent-purple); --tvar-text: #fff; }
+    .slide--oranzova { --tvar: var(--accent-orange); --hlava: var(--accent-orange); --tvar-text: var(--color-navy); }
+    /* pauza: jen malé kulaté tlačítko v rohu fotky (Filip 10. 12.: bez teček a nápisu); popisek má čtečka a bublina po najetí myší */
+    .slides__pause { position: absolute; z-index: 3; right: max(var(--container-pad), calc((100% - var(--container-max)) / 2 + var(--container-pad)));
+                     bottom: calc(var(--prekryv) + 16px); display: grid; place-items: center; width: 44px; height: 44px; padding: 0;
+                     border: 0; border-radius: 50%; background: rgba(20, 40, 75, .72); color: #fff; cursor: pointer; }
+    .slides__pause:hover { background: var(--color-navy); }
+    .slides__pause svg { width: 16px; height: 16px; fill: currentColor; }
+    .slides__pause:focus-visible { outline: 3px solid #fff; outline-offset: 2px; box-shadow: 0 0 0 5px var(--color-navy); }
+    @media (max-width: 720px) {
+      .slides { --prekryv: 20px; }
+      .slide__wrap { align-items: flex-end; padding: 0 0 16px; }
+      .slide__label { padding: 14px 26px 16px 20px; border-radius: 40px 10px 40px 10px; gap: 4px; }
+      .slide__label::before { left: 20px; top: -42px; width: 30px; height: 35px; }
+      .slide__word { font-size: 2.25rem; }
+      .slide__sub { font-size: 1rem; }
+      .slides__pause { top: 12px; bottom: auto; right: 12px; }
+    }
+    @media (prefers-reduced-motion: reduce) { .slide, .slide.is-active { transition: none; } }
+
+    /* menu Škola má od verze 6 čtyři sloupce (přibylo Poradenství a podpora) */
+    #mega-skola .mega__inner { grid-template-columns: repeat(4, 1fr); }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#hlavni-obsah">Přeskočit na obsah</a>
+
+  <!-- 1. Horní lišta – VERZE 6 (10. 12. 2026): princip z gjkt.cz (kontakt vlevo, ikony vpravo), barvy z loga ZŠ SNP.
+       Tmavě modrá z loga, ne červená: červená je na webu jen pro výstrahy. Proužek dole = čtyři barvy loga.
+       Ikony: Facebook a Instagram = oficiální značky v jednobarevné bílé podobě (tvary Simple Icons, CC0; pravidla Meta jednobarevnou verzi dovolují);
+       Bakaláři = jednobarevný symbol z bakalari.cz (jako v dlaždici); Jídelna = plná ikona příboru z Material Icons (Apache 2.0) – Strava.cz jednobarevnou značku nemá.
+       Odkazy na sítě jsou ty z menu dnešního zssnp.cz (ověřeno 10. 12. 2026). YouTube: škola vlastní kanál nemá → ikona není ([DOPLNIT], kdyby kanál vznikl).
+       Na mobilu jeden řádek: telefon, e-mail, Facebook, Instagram (Bakaláři a jídelna jsou v dlaždicích hned pod fotkou, úřední deska a jazyky v menu). -->
+  <div class="topbar6">
+    <div class="container topbar6__inner">
+      <ul class="topbar6__list" aria-label="Kontakt na školu">
+        <li><a class="topbar6__link" href="tel:+420495541388"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/></svg><span>+420&nbsp;495&nbsp;541&nbsp;388</span></a></li>
+        <li><a class="topbar6__link topbar6__mail" href="mailto:skola@zssnp.cz"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg><span class="topbar6__mailtext">skola@zssnp.cz</span></a></li>
+      </ul>
+      <div class="topbar6__right">
+        <ul class="topbar6__list" aria-label="Sítě a služby školy">
+          <li><a class="topbar6__link topbar6__icon" href="https://www.facebook.com/people/Z%C3%A1kladn%C3%AD-%C5%A1kola-SNP-Hradec-Kr%C3%A1lov%C3%A9/100078915333915/" aria-label="Facebook školy" title="Facebook školy"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a></li>
+          <li><a class="topbar6__link topbar6__icon" href="https://www.instagram.com/zakladniskola_snphk/" aria-label="Instagram školy" title="Instagram školy"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a></li>
+          <li class="topbar6__mid topbar6__first"><a class="topbar6__link topbar6__icon" href="https://bakalari.zssnphk.cz/" aria-label="Bakaláři" title="Bakaláři"><svg viewBox="0 0 135 135" aria-hidden="true" focusable="false"><path d="M61.3003 6.29476C64.85 4.16092 69.2906 4.16081 72.8403 6.29476L115.084 31.6912C118.446 33.7123 120.502 37.3446 120.502 41.2635V92.8758C120.502 96.7947 118.446 100.427 115.084 102.448L72.8403 127.845C69.2906 129.979 64.8501 129.978 61.3003 127.845L19.0552 102.448C15.6934 100.427 13.6372 96.7946 13.6372 92.8758V41.2635C13.6373 37.3447 15.6934 33.7124 19.0552 31.6912L61.3003 6.29476ZM70.9858 23.3368C68.745 22.0392 65.9823 22.0294 63.7319 23.3104L32.1772 41.2743C29.9068 42.5669 28.5044 44.976 28.5044 47.5858V83.6688C28.5045 87.6815 31.7631 90.9344 35.7817 90.9344C39.8002 90.9342 43.058 87.6813 43.0581 83.6688V51.8075L67.3052 38.0037L91.0825 51.7713V53.0653L81.689 58.2977C79.3852 59.5809 77.9577 62.0083 77.9575 64.6424V69.5164C77.9576 72.1507 79.385 74.579 81.689 75.8621L91.0825 81.0936V82.3407L72.9507 92.6063C69.4551 94.5856 68.2283 99.02 70.2104 102.511C72.1926 106.001 76.6336 107.226 80.1294 105.247L101.948 92.8934C104.227 91.603 105.635 89.1891 105.635 86.5731V76.826C105.635 74.192 104.207 71.7645 101.904 70.4813L95.7964 67.0799L101.904 63.6785C104.208 62.3953 105.635 59.967 105.635 57.3328V47.5858C105.635 44.995 104.254 42.6003 102.009 41.3006L70.9858 23.3368Z"/></svg></a></li>
+          <li class="topbar6__mid"><a class="topbar6__link topbar6__icon" href="https://app.strava.cz/jidelnicky?jidelna=3668" aria-label="Jídelníček na Strava.cz" title="Jídelníček na Strava.cz"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 9H9V2H7v7H5V2H3v7c0 2.12 1.66 3.84 3.75 3.97V22h2.5v-9.03C11.34 12.84 13 11.12 13 9V2h-2v7zm5-3v8h2.5v8H21V2c-2.76 0-5 2.24-5 4z"/></svg></a></li>
+          <li class="topbar6__wide topbar6__first"><a class="topbar6__link" href="#uredni-deska">Úřední deska</a></li>
+        </ul>
+        <ul class="topbar6__list topbar6__wide topbar6__lang" aria-label="Jazyk webu">
+          <li><a class="topbar6__link" href="#en" lang="en" hreflang="en">English</a></li>
+          <li><a class="topbar6__link" href="#uk" lang="uk" hreflang="uk">Українська</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Hlavička -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#uvod">
+        <img
+          class="brand__logo"
+          src="https://www.zssnp.cz/files/publishing/snp_logo_text-1_31.svg"
+          alt=""
+          width="100"
+          height="46"
+        >
+        <span class="brand__text">
+          <span class="brand__sub">Základní škola Hradec Králové</span>
+          <span class="brand__title">tř.&nbsp;SNP&nbsp;694</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Hlavní navigace">
+        <ul class="primary-nav__list">
+          <li>
+            <button class="primary-nav__link primary-nav__toggle" type="button" aria-expanded="false" aria-controls="mega-pro-rodice">
+              Rodiče a&nbsp;žáci
+              <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </li>
+          <li>
+            <button class="primary-nav__link primary-nav__toggle" type="button" aria-expanded="false" aria-controls="mega-skola">
+              Škola
+              <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </li>
+          <li><a class="primary-nav__link" href="#druzina">Družina</a></li>
+          <li><a class="primary-nav__link" href="#jidelna">Jídelna</a></li>
+          <li><a class="primary-nav__link" href="#krouzky">Kroužky</a></li>
+          <li>
+            <button class="primary-nav__link primary-nav__toggle" type="button" aria-expanded="false" aria-controls="mega-kontakty">
+              Kontakty
+              <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          class="search-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="hledani"
+          aria-label="Hledat"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <path d="m20 20-3.5-3.5"/>
+          </svg>
+        </button>
+
+        <!-- Místo pro ZVÝRAZNĚNÉ TLAČÍTKO: v administraci text + odkaz + zobrazit od–do.
+             Teď Zápis (leden–duben), jindy cokoli, co škola potřebuje zvýraznit; prázdné = tlačítko zmizí. -->
+        <div class="header-cta">
+          <a class="btn btn--primary" href="#zapis">Zápis&nbsp;2027/28</a>
+        </div>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobilni-menu"
+        >
+          Menu
+        </button>
+      </div>
+    </div>
+
+    <!-- Rozbalovací menu na počítači. Otevírá se kliknutím (ne najetím myši), Esc zavře.
+         Fotka vpravo se mění podle odkazu, na který uživatel najede nebo přejde klávesnicí; sama se netočí.
+         Fotky jsou ilustrační ze zssnp.cz, v systému je přiřadí škola (zmenšeniny do 150 kB). -->
+    <div class="mega" id="mega-pro-rodice" hidden>
+      <div class="container mega__inner">
+        <div class="mega__col">
+          <p class="mega__heading" id="mr-kazdy-den">Každý den</p>
+          <ul class="mega__list" aria-labelledby="mr-kazdy-den">
+            <li><a class="mega__link" href="https://bakalari.zssnphk.cz/" data-foto="1">Bakaláři</a></li>
+            <li><a class="mega__link" href="#organizace-roku" data-foto="1">Organizace školního roku</a></li>
+            <li><a class="mega__link" href="#bellhop" data-foto="0">BELLHOP&nbsp;– vstup do budovy</a></li>
+            <!-- Filip 6. 12. 2026: třídní fond chce rozhodně zvlášť (podstránka: platba přes Bakaláře + video Bakalářů pro rodiče) -->
+            <li><a class="mega__link" href="#tridni-fond" data-foto="1">Třídní fond</a></li>
+          </ul>
+        </div>
+        <div class="mega__col">
+          <p class="mega__heading" id="mr-formulare">Formuláře a&nbsp;pomoc</p>
+          <ul class="mega__list" aria-labelledby="mr-formulare">
+            <li><a class="mega__link" href="#co-delat-kdyz" data-foto="3">Co dělat, když…</a></li>
+            <!-- Filip 5. 12. 2026: anonymní schránka pro žáky (vzor zsuprkova.cz/zakladni-skola/schranka-duvery). Nástroj (FaceUp / formulář) rozhodne škola. -->
+            <li><a class="mega__link" href="#schranka-duvery" data-foto="3">Schránka důvěry</a></li>
+            <li><a class="mega__link" href="#dokumenty-ke-stazeni" data-foto="3">Dokumenty ke stažení</a></li>
+            <li><a class="mega__link" href="#poradenske-pracoviste" data-foto="3">Školní poradenské pracoviště</a></li>
+            <li><a class="mega__link" href="#pro-ukrajinske-zaky" data-foto="0">Pro ukrajinské žáky</a></li>
+          </ul>
+        </div>
+        <div class="mega__col">
+          <p class="mega__heading" id="mr-vyuka">Výuka</p>
+          <!-- Filip 5. 12. 2026: místo termínů (ty jsou na úvodu v „Co nás čeká“). Dnes skryté na /pro-zaky-a-rodice a pod Kontakty. -->
+          <ul class="mega__list" aria-labelledby="mr-vyuka">
+            <li><a class="mega__link" href="https://bakalari.zssnphk.cz/Timetable/Public" data-foto="1">Rozvrh hodin</a></li>
+            <li><a class="mega__link" href="#stranky-vyucujicich" data-foto="3">Webové stránky vyučujících</a></li>
+            <li><a class="mega__link" href="#vyukove-materialy" data-foto="3">Výukové materiály</a></li>
+            <li><a class="mega__link" href="#doucovani" data-foto="3">Doučování</a></li>
+            <!-- Filip 5. 12. 2026: přijímačky na SŠ, nanečisto, kariérní poradce na jedné stránce (dnes rozházené) -->
+            <li><a class="mega__link" href="#devataci" data-foto="1">Informace pro deváťáky</a></li>
+            <li><a class="mega__link" href="https://classroom.google.com/" data-foto="1">Google Učebna</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="mega" id="mega-skola" hidden>
+      <div class="container mega__inner">
+        <div class="mega__col">
+          <p class="mega__heading" id="ms-o-skole">O&nbsp;škole</p>
+          <ul class="mega__list" aria-labelledby="ms-o-skole">
+            <li><a class="mega__link" href="#nase-skola" data-foto="0">Naše škola</a></li>
+            <li><a class="mega__link" href="#skolska-rada" data-foto="3">Školská rada</a></li>
+            <li><a class="mega__link" href="#zakovsky-parlament" data-foto="1">Žákovský parlament</a></li>
+            <li><a class="mega__link" href="#spolek" data-foto="1">Spolek</a></li>
+            <li><a class="mega__link" href="#skolni-knihovna" data-foto="0">Školní knihovna</a></li>
+            <li><a class="mega__link" href="#skolni-hriste" data-foto="1">Školní hřiště</a></li>
+          </ul>
+        </div>
+        <div class="mega__col">
+          <p class="mega__heading" id="ms-budouci">Pro budoucí žáky</p>
+          <ul class="mega__list" aria-labelledby="ms-budouci">
+            <li><a class="mega__link" href="#zapis" data-foto="3">Zápis do 1.&nbsp;tříd</a></li>
+            <li><a class="mega__link" href="#spadovost" data-foto="3">Spádovost škol v&nbsp;Hradci Králové</a></li>
+            <li><a class="mega__link" href="#dokumenty-k-zapisu" data-foto="3">Dokumenty k&nbsp;zápisu</a></li>
+            <li><a class="mega__link" href="#predskolacek" data-foto="0">Předškoláček 2026/2027</a></li>
+          </ul>
+        </div>
+        <div class="mega__col">
+          <p class="mega__heading" id="ms-dokumenty">Dokumenty a&nbsp;projekty</p>
+          <ul class="mega__list" aria-labelledby="ms-dokumenty">
+            <li><a class="mega__link" href="#zakladni-dokumenty" data-foto="3">Základní dokumenty školy</a></li>
+            <li><a class="mega__link" href="#povinne-informace" data-foto="3">Povinné informace</a></li>
+            <li><a class="mega__link" href="#projekty" data-foto="2">Projekty</a></li>
+            <li><a class="mega__link" href="#erasmus" data-foto="2">Projekty Erasmus+</a></li>
+            <li><a class="mega__link" href="#partneri-granty" data-foto="2">Partneři a&nbsp;granty</a></li>
+          </ul>
+        </div>
+        <!-- VERZE 6: kategorie Poradenství a podpora (Filip 10. 12. 2026). Školní poradenské pracoviště zůstává i v menu Rodiče a žáci:
+             rodiče ho hledají tam, tady je jako zastřešující stránka rolí nad ním. -->
+        <div class="mega__col">
+          <p class="mega__heading" id="ms-poradenstvi">Poradenství a&nbsp;podpora</p>
+          <ul class="mega__list" aria-labelledby="ms-poradenstvi">
+            <li><a class="mega__link" href="#skolni-psycholog" data-foto="3">Školní psycholog</a></li>
+            <li><a class="mega__link" href="#specialni-pedagog" data-foto="3">Speciální pedagog</a></li>
+            <li><a class="mega__link" href="#vychovny-poradce" data-foto="3">Výchovný poradce</a></li>
+            <li><a class="mega__link" href="#karierni-poradce" data-foto="3">Kariérní poradce</a></li>
+            <li><a class="mega__link" href="#metodik-prevence" data-foto="3">Metodik prevence</a></li>
+            <li><a class="mega__link" href="#poradenske-pracoviste" data-foto="3">Školní poradenské pracoviště</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Kontakty (Filip 5. 12. 2026): sekretariát hned viditelný, pod ním rozcestník jako na dnešním webu v Kontaktech.
+         Úřední hodiny podle Povinných informací školy (5. 12. 2026). -->
+    <div class="mega" id="mega-kontakty" hidden>
+      <div class="container mega__inner">
+        <div class="mega__col mega-contact">
+          <p class="mega__heading">Sekretariát</p>
+          <a class="mega-contact__big" href="tel:+420495541388" data-foto="0">+420&nbsp;495&nbsp;541&nbsp;388</a>
+          <a class="mega-contact__big" href="mailto:skola@zssnp.cz" data-foto="0">skola@zssnp.cz</a>
+          <p class="mega-contact__row">Úřední hodiny: pondělí 8:00–10:00 (o&nbsp;prázdninách jinak)</p>
+          <p class="mega-contact__row">Datová schránka: zn7mmn5</p>
+          <p class="mega-contact__row">tř.&nbsp;SNP&nbsp;694/40, 500&nbsp;03 Hradec&nbsp;Králové</p>
+        </div>
+        <div class="mega__col">
+          <p class="mega__heading" id="mk-lide">Lidé</p>
+          <ul class="mega__list" aria-labelledby="mk-lide">
+            <li><a class="mega__link" href="#vedeni-skoly" data-foto="1">Vedení školy</a></li>
+            <li><a class="mega__link" href="#pedagogove" data-foto="1">Učitelé a&nbsp;jejich e-maily</a></li>
+            <li><a class="mega__link" href="#asistence" data-foto="1">Asistence</a></li>
+          </ul>
+        </div>
+        <div class="mega__col">
+          <p class="mega__heading" id="mk-provoz">Provoz a&nbsp;úřad</p>
+          <ul class="mega__list" aria-labelledby="mk-provoz">
+            <li><a class="mega__link" href="#podatelna" data-foto="0">Podatelna</a></li>
+            <li><a class="mega__link" href="#kontakty-fakturacni-udaje" data-foto="0">Fakturační údaje a&nbsp;IČO</a></li>
+            <li><a class="mega__link" href="#kontakt" data-foto="0">Kudy k&nbsp;nám (mapa)</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Vyhledávání: v náhledu se jen otevírá, hledání napojí redakční systém (stránka výsledků /hledat) -->
+    <div class="search-panel" id="hledani" hidden>
+      <div class="container">
+        <div class="search-panel__inner">
+          <form class="search-form" role="search" action="#hledani" method="get">
+            <label class="search-form__label" for="hledani-pole">Hledat na webu školy</label>
+            <div class="search-form__row">
+              <input class="search-form__input" type="search" id="hledani-pole" name="q" placeholder="Například jídelníček" autocomplete="off">
+              <button class="btn btn--dark" type="submit">Hledat</button>
+            </div>
+          </form>
+
+          <!-- Odkazy podle statistik hledání a návštěvnosti; do té doby stejné jako rychlé odkazy v úvodu -->
+          <div class="search-panel__popular">
+            <p class="eyebrow" id="nejcasteji-hledate">Nejčastěji hledáte</p>
+            <ul class="search-panel__list" aria-labelledby="nejcasteji-hledate">
+            <li><a class="search-panel__link" href="https://bakalari.zssnphk.cz/">Bakaláři</a></li>
+            <li><a class="search-panel__link" href="https://app.strava.cz/jidelnicky?jidelna=3668">Jídelníček</a></li>
+            <li><a class="search-panel__link" href="#druzina">Družina</a></li>
+            <li><a class="search-panel__link" href="#krouzky">Kroužky</a></li>
+            <li><a class="search-panel__link" href="#organizace-roku">Organizace roku</a></li>
+            <li><a class="search-panel__link" href="#uredni-deska">Úřední deska</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobilni-menu" hidden>
+      <div class="container">
+        <form class="mobile-menu__search" role="search" action="#hledani" method="get">
+          <label class="search-form__label" for="hledani-pole-menu">Hledat na webu školy</label>
+          <div class="search-form__row">
+            <input class="search-form__input" type="search" id="hledani-pole-menu" name="q" autocomplete="off">
+            <button class="btn btn--dark" type="submit">Hledat</button>
+          </div>
+        </form>
+
+        <!-- Jazyk webu: aktuální jazyk má aria-current; odkazy vedou na jazykové verze (kterým stránkám je škola přeloží, rozhodne škola) -->
+        <ul class="mm-lang" aria-label="Jazyk webu">
+          <li><a href="#cs" lang="cs" hreflang="cs" aria-current="true">Čeština</a></li>
+          <li><a href="#en" lang="en" hreflang="en">English</a></li>
+          <li><a href="#uk" lang="uk" hreflang="uk">Українська</a></li>
+        </ul>
+
+        <nav aria-label="Mobilní navigace">
+          <ul class="mobile-menu__nav">
+            <li>
+              <button class="mobile-menu__link mm-toggle" type="button" aria-expanded="false" aria-controls="mm-pro-rodice">
+                Rodiče a&nbsp;žáci
+                <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="mm-panel" id="mm-pro-rodice" hidden>
+                <ul class="mm-list">
+                  <li><a class="mm-link" href="https://bakalari.zssnphk.cz/">Bakaláři</a></li>
+                  <li><a class="mm-link" href="#organizace-roku">Organizace školního roku</a></li>
+                  <li><a class="mm-link" href="#tridni-fond">Třídní fond</a></li>
+                  <li><a class="mm-link" href="#co-delat-kdyz">Co dělat, když…</a></li>
+                  <li><a class="mm-link" href="#schranka-duvery">Schránka důvěry</a></li>
+                  <li><a class="mm-link" href="#dokumenty-ke-stazeni">Dokumenty ke stažení</a></li>
+                  <li><a class="mm-link" href="#bellhop">BELLHOP&nbsp;– vstup do budovy</a></li>
+                  <li><a class="mm-link" href="#poradenske-pracoviste">Školní poradenské pracoviště</a></li>
+                  <li><a class="mm-link" href="#pro-ukrajinske-zaky">Pro ukrajinské žáky</a></li>
+                </ul>
+                <p class="mm-events-heading" id="mm-vyuka">Výuka</p>
+                <ul class="mm-list" aria-labelledby="mm-vyuka">
+                  <li><a class="mm-link" href="https://bakalari.zssnphk.cz/Timetable/Public">Rozvrh hodin</a></li>
+                  <li><a class="mm-link" href="#stranky-vyucujicich">Webové stránky vyučujících</a></li>
+                  <li><a class="mm-link" href="#vyukove-materialy">Výukové materiály</a></li>
+                  <li><a class="mm-link" href="#doucovani">Doučování</a></li>
+                  <li><a class="mm-link" href="#devataci">Informace pro deváťáky</a></li>
+                  <li><a class="mm-link" href="https://classroom.google.com/">Google Učebna</a></li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <button class="mobile-menu__link mm-toggle" type="button" aria-expanded="false" aria-controls="mm-skola">
+                Škola
+                <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="mm-panel" id="mm-skola" hidden>
+                <ul class="mm-list">
+                  <li><a class="mm-link" href="#nase-skola">Naše škola</a></li>
+                  <li><a class="mm-link" href="#zapis">Zápis do 1.&nbsp;tříd</a></li>
+                  <li><a class="mm-link" href="#predskolacek">Předškoláček 2026/2027</a></li>
+                  <li><a class="mm-link" href="#zakladni-dokumenty">Základní dokumenty školy</a></li>
+                  <li><a class="mm-link" href="#povinne-informace">Povinné informace</a></li>
+                  <li><a class="mm-link" href="#skolska-rada">Školská rada</a></li>
+                  <li><a class="mm-link" href="#zakovsky-parlament">Žákovský parlament</a></li>
+                  <li><a class="mm-link" href="#projekty">Projekty a&nbsp;Erasmus+</a></li>
+                </ul>
+                <p class="mm-events-heading" id="mm-poradenstvi">Poradenství a&nbsp;podpora</p>
+                <ul class="mm-list" aria-labelledby="mm-poradenstvi">
+                  <li><a class="mm-link" href="#skolni-psycholog">Školní psycholog</a></li>
+                  <li><a class="mm-link" href="#specialni-pedagog">Speciální pedagog</a></li>
+                  <li><a class="mm-link" href="#vychovny-poradce">Výchovný poradce</a></li>
+                  <li><a class="mm-link" href="#karierni-poradce">Kariérní poradce</a></li>
+                  <li><a class="mm-link" href="#metodik-prevence">Metodik prevence</a></li>
+                  <li><a class="mm-link" href="#poradenske-pracoviste">Školní poradenské pracoviště</a></li>
+                </ul>
+              </div>
+            </li>
+            <li><a class="mobile-menu__link" href="#druzina">Družina</a></li>
+            <li><a class="mobile-menu__link" href="#jidelna">Jídelna</a></li>
+            <li><a class="mobile-menu__link" href="#krouzky">Kroužky</a></li>
+            <li>
+              <button class="mobile-menu__link mm-toggle" type="button" aria-expanded="false" aria-controls="mm-kontakty">
+                Kontakty
+                <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="mm-panel" id="mm-kontakty" hidden>
+                <ul class="mm-list">
+                  <li><a class="mm-link" href="tel:+420495541388">Sekretariát: +420&nbsp;495&nbsp;541&nbsp;388</a></li>
+                  <li><a class="mm-link" href="mailto:skola@zssnp.cz">skola@zssnp.cz</a></li>
+                  <li><a class="mm-link" href="#vedeni-skoly">Vedení školy</a></li>
+                  <li><a class="mm-link" href="#pedagogove">Učitelé a&nbsp;jejich e-maily</a></li>
+                  <li><a class="mm-link" href="#asistence">Asistence</a></li>
+                  <li><a class="mm-link" href="#podatelna">Podatelna</a></li>
+                  <li><a class="mm-link" href="#kontakty-fakturacni-udaje">Fakturační údaje a&nbsp;IČO</a></li>
+                  <li><a class="mm-link" href="#kontakt">Kudy k&nbsp;nám (mapa)</a></li>
+                </ul>
+              </div>
+            </li>
+          </ul>
+        </nav>
+        <div class="mobile-menu__cta">
+          <a class="btn btn--primary" href="#zapis">Zápis&nbsp;2027/28</a>
+        </div>
+        <ul class="mobile-menu__utility" aria-label="Další odkazy">
+          <li><a class="mobile-menu__utility-link" href="#uredni-deska">Úřední deska</a></li>
+          <li><a class="mobile-menu__utility-link" href="#povinne-informace">Povinné informace</a></li>
+          <li><a class="mobile-menu__utility-link" href="#instagram">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="hlavni-obsah">
+    <!-- VERZE 6 (10. 12. 2026): jen nová horní lišta a střídající se úvodní fotky (podle principu gjkt.cz), zbytek = verze 5 -->
+    <!-- VERZE 5 (6. 12. 2026): úvod + dlaždice → Co nás čeká → Z dění ve škole → Co dělat, když… → Zápis (sezónně) → Proč k nám → Kontakt -->
+    <!-- VARIANTA A „Nástěnka pro rodiče“ (4. 12. 2026): úvod → Co nás čeká → Z dění ve škole → Zápis (sezónně) → Proč k nám → Kontakt -->
+    <!-- 3. Úvod -->
+    <section class="hero hero--a hero--slides" id="uvod" aria-labelledby="hero-nadpis">
+      <!-- VERZE 6 (10. 12. 2026): úvodní fotky se střídají jako na gjkt.cz, ale: slova z pilířů školy a z dění (sport, kroužky, akce);
+           tvar neprůhledný (kontrast slova nezávisí na fotce) a odvozený z postaviček loga (oválná hlava + tělo), ne kosočtverec GJKT;
+           7 s na snímek; malé kulaté tlačítko pauzy v rohu (Filip: bez teček a nápisu, minimalisticky), zastaví se i při najetí myší;
+           při „omezit pohyb“ v systému nic samo nejede (WCAG 2.2.2, zákon 99/2019 Sb.). Slova jsou text, ne nadpisy – H1 zůstává v kartě pod fotkou.
+           Pro eStudio: snímky (fotka + slovo + řádek pod ním + barva) zadává škola v administraci; fotky zmenšit na 1920 px, do 300 kB. -->
+      <div class="hero__media slides" role="region" aria-roledescription="prezentace" aria-label="Úvodní fotky">
+        <button class="slides__pause" type="button" title="Pozastavit střídání fotek"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg><span class="sr-only6">Pozastavit střídání fotek</span></button>
+        <div class="slides__track" aria-live="off">
+          <div class="slide slide--modra is-active" role="group" aria-roledescription="snímek" aria-label="1 ze 6: Jazyky">
+            <img class="hero__img" src="https://www.zssnp.cz/files/publishing/img_4101_2720.jpg" alt="Předávání ocenění v jazykové soutěži na pódiu" width="4032" height="3024" fetchpriority="high">
+            <div class="slide__wrap"><div class="container">
+              <p class="slide__label"><span class="slide__word">Jazyky</span> <span class="slide__sub">od první třídy</span></p>
+            </div></div>
+          </div>
+          <div class="slide slide--fialova" role="group" aria-roledescription="snímek" aria-label="2 ze 6: Podpora">
+            <img class="hero__img" src="https://www.zssnp.cz/files/publishing/img_4138_2718.jpg" alt="Žákyně pracují ve skupině ve školní knihovně" width="4032" height="3024" decoding="async">
+            <div class="slide__wrap"><div class="container">
+              <p class="slide__label"><span class="slide__word">Podpora</span> <span class="slide__sub">pro každého žáka</span></p>
+            </div></div>
+          </div>
+          <div class="slide slide--oranzova" role="group" aria-roledescription="snímek" aria-label="3 ze 6: Evropa">
+            <img class="hero__img" src="https://www.zssnp.cz/files/publishing/1000078881_3153.jpg" alt="Žáci na pobřeží u La Ciotat při setkání Erasmus+" width="2048" height="1536" decoding="async" style="object-position: center 80%">
+            <div class="slide__wrap"><div class="container">
+              <p class="slide__label"><span class="slide__word">Evropa</span> <span class="slide__sub">Erasmus+ a výměnné pobyty</span></p>
+            </div></div>
+          </div>
+          <div class="slide slide--modra" role="group" aria-roledescription="snímek" aria-label="4 ze 6: Sport">
+            <img class="hero__img" src="https://www.zssnp.cz/files/publishing/img_9002_3157.jpeg" alt="Florbalový tým školy v dresech ve sportovní hale" width="5712" height="4284" decoding="async" style="object-position: center 20%">
+            <div class="slide__wrap"><div class="container">
+              <p class="slide__label"><span class="slide__word">Sport</span> <span class="slide__sub">florbal, atletika, plavání</span></p>
+            </div></div>
+          </div>
+          <div class="slide slide--fialova" role="group" aria-roledescription="snímek" aria-label="5 ze 6: Kroužky">
+            <img class="hero__img" src="https://www.zssnp.cz/files/gallery/keramika-2021/4.jpg" alt="Žákyně modeluje z hlíny na kroužku keramiky" width="800" height="600" decoding="async">
+            <div class="slide__wrap"><div class="container">
+              <p class="slide__label"><span class="slide__word">Kroužky</span> <span class="slide__sub">keramika, šachy a další</span></p>
+            </div></div>
+          </div>
+          <div class="slide slide--oranzova" role="group" aria-roledescription="snímek" aria-label="6 ze 6: Akce školy">
+            <img class="hero__img" src="https://www.zssnp.cz/files/tinymce/Akce%20%C5%A1koly/Nov%C3%A1%20slo%C5%BEka/9bed9518-e0be-461b-9588-a8c8cf84ad84.JPG" alt="Žáci ve společenském oblečení na školním plese" width="1690" height="1267" decoding="async">
+            <div class="slide__wrap"><div class="container">
+              <p class="slide__label"><span class="slide__word">Akce školy</span> <span class="slide__sub">školní ples, Mikulášské dopoledne</span></p>
+            </div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero__card-wrap">
+        <div class="hero__card">
+          <h1 id="hero-nadpis">Základní škola SNP</h1>
+          <p class="hero__lead">
+            <!-- Návrh věty, vybere vedení. Fakta z pilířů na zssnp.cz -->Angličtina čtyřikrát týdně už v&nbsp;1.&nbsp;třídách, dva rodilí mluvčí a&nbsp;individuální podpora pro každého žáka.
+          </p>
+
+        </div>
+          <!-- Verze 5: rychlé odkazy jako velké dlaždice s logem služby (Filip 7. 12. 2026). Popisky jsou fakta z menu webu, ne slogany.
+               LOGA – pro eStudio: v náhledu se načítají přímo z webu poskytovatele; do ostrého webu logo stáhnout
+               v plném rozlišení od poskytovatele (ideálně SVG) a uložit k sobě, neodkazovat na cizí server.
+               Bakaláři: https://www.bakalari.cz/favicons/safari-pinned-tab.svg (jednobarevný symbol z webu poskytovatele; náhled ho přes CSS zobrazuje bíle
+                         na tmavě modré – vyžádat bílou variantu symbolu; barevné logo se slovem je na https://www.bakalari.cz/images/bakalari-logo.svg)
+               Strava.cz: https://app.strava.cz/images/icons/icon-x512.png (ikona aplikace z manifestu app.strava.cz)
+               BELLHOP: https://www.bellhop.cz/wp-content/uploads/2019/02/cropped-bellhop-logo-270x270.png (ikona webu bellhop.cz, jen 270 px)
+               Návody a Kontakty logo nemají: plné ikony Material Icons (Google, licence Apache 2.0),
+               zdroj github.com/google/material-design-icons, src/action/contact_support a src/communication/call. -->
+          <nav class="tiles" aria-label="Rychlý rozcestník pro rodiče a žáky">
+            <a class="tile tile--bakalari" href="https://bakalari.zssnphk.cz/">
+              <span class="tile__mark tile__mark--bakalari"><img src="https://www.bakalari.cz/favicons/safari-pinned-tab.svg" alt="" width="64" height="64"></span>
+              <span class="tile__text">
+                <span class="tile__title">Bakaláři</span>
+                <span class="tile__kicker">Známky, rozvrh, zprávy</span>
+              </span>
+            </a>
+            <a class="tile tile--strava" href="https://app.strava.cz/jidelnicky?jidelna=3668">
+              <span class="tile__mark"><img src="https://app.strava.cz/images/icons/icon-x512.png" alt="" width="64" height="64"></span>
+              <span class="tile__text">
+                <span class="tile__title">Jídelníček</span>
+                <span class="tile__kicker">Obědy na Strava.cz</span>
+              </span>
+            </a>
+            <a class="tile tile--bellhop" href="#bellhop">
+              <span class="tile__mark"><img src="https://www.bellhop.cz/wp-content/uploads/2019/02/cropped-bellhop-logo-270x270.png" alt="" width="64" height="64"></span>
+              <span class="tile__text">
+                <span class="tile__title">BELLHOP</span>
+                <span class="tile__kicker">Vstup do budovy</span>
+              </span>
+            </a>
+            <a class="tile tile--navody" href="#co-delat-kdyz">
+              <span class="tile__mark"><svg viewBox="1.5 2 20 20" aria-hidden="true" focusable="false"><path fill="#A15FFF" d="M11.5 2C6.81 2 3 5.81 3 10.5S6.81 19 11.5 19h.5v3c4.86-2.34 8-7 8-11.5C20 5.81 16.19 2 11.5 2zm1 14.5h-2v-2h2v2zm0-3.5h-2c0-3.25 3-3 3-5 0-1.1-.9-2-2-2s-2 .9-2 2h-2c0-2.21 1.79-4 4-4s4 1.79 4 4c0 2.5-3 2.75-3 5z"/></svg></span>
+              <span class="tile__text">
+                <span class="tile__title">Návody</span>
+                <span class="tile__kicker">Co dělat, když…</span>
+              </span>
+            </a>
+            <a class="tile tile--kontakt" href="#kontakt">
+              <span class="tile__mark"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="32" fill="#14284B"/><path fill="#fff" transform="translate(14 14) scale(1.5)" d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/></svg></span>
+              <span class="tile__text">
+                <span class="tile__title">Kontakty</span>
+                <span class="tile__kicker">Tel. 495&nbsp;541&nbsp;388</span>
+              </span>
+            </a>
+          </nav>
+          <p class="tiles-zapis"><a class="btn btn--outline" href="#zapis">Zápis&nbsp;2027/28</a></p>
+      </div>
+    </section>
+
+    <!-- A1. Co nás čeká – nejbližších 5 událostí z typu obsahu „Událost“ (datum od–do, název, pro koho).
+         Zadává se jednou v srpnu z Organizace školního roku; minulé události mizí samy.
+         Termíny doslova ze zssnp.cz/organizace-skolniho-roku (stav 4. 12. 2026). -->
+    <section class="section section--warm section--tight" id="co-nas-ceka" aria-labelledby="co-nas-ceka-nadpis">
+      <div class="container">
+        <div class="upcoming-header">
+          <div>
+            <p class="eyebrow">Školní rok 2026/2027</p>
+            <h2 id="co-nas-ceka-nadpis">Co nás čeká</h2>
+          </div>
+          <a class="text-link" href="#organizace-roku">
+            <span>Celá organizace školního roku</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+
+        <ol class="upcoming">
+          <li class="event event--holiday">
+            <div class="event__when">
+              <span class="event__weekday">středa</span>
+              <time class="event__date" datetime="2026-12-23">23.&nbsp;12.</time>
+              <span class="event__until">až <time datetime="2027-01-01">1.&nbsp;1.&nbsp;2027</time></span>
+            </div>
+            <div>
+              <p class="event__title">Vánoční prázdniny</p>
+              <p class="event__who">Celá škola</p>
+            </div>
+          </li>
+
+          <li class="event event--class">
+            <div class="event__when">
+              <span class="event__weekday">středa</span>
+              <time class="event__date" datetime="2027-01-27">27.&nbsp;1.</time>
+            </div>
+            <div>
+              <p class="event__title">Přijímačky nanečisto</p>
+              <p class="event__who">Žáci 9.&nbsp;ročníku</p>
+            </div>
+          </li>
+
+          <li class="event">
+            <div class="event__when">
+              <span class="event__weekday">čtvrtek</span>
+              <time class="event__date" datetime="2027-01-28">28.&nbsp;1.</time>
+            </div>
+            <div>
+              <p class="event__title">Vysvědčení za 1.&nbsp;pololetí</p>
+              <p class="event__who">Celá škola</p>
+            </div>
+          </li>
+
+          <li class="event event--holiday">
+            <div class="event__when">
+              <span class="event__weekday">pátek</span>
+              <time class="event__date" datetime="2027-01-29">29.&nbsp;1.</time>
+            </div>
+            <div>
+              <p class="event__title">Pololetní prázdniny</p>
+              <p class="event__who">Celá škola</p>
+            </div>
+          </li>
+
+          <li class="event event--zapis">
+            <div class="event__when">
+              <span class="event__weekday">pátek a&nbsp;sobota</span>
+              <time class="event__date" datetime="2027-02-05">5.&nbsp;2.</time>
+              <span class="event__until">a&nbsp;<time datetime="2027-02-06">6.&nbsp;2.&nbsp;2027</time></span>
+            </div>
+            <div>
+              <p class="event__title">Zápis do 1.&nbsp;tříd</p>
+              <p class="event__who">Budoucí prvňáčci</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Pravidlo pro systém: do střídání jen články mladší 60 dnů (výjimka: článek, který škola vybere ručně).
+         Jsou-li méně než 2, střídání se vypne a zůstane jeden velký článek. -->
+    <!-- A2. Z dění ve škole – vybraný článek (zaškrtávátko „Zobrazit na úvodu“) + 3 nejnovější aktuality + pás fotek.
+         Nahrazuje samostatné bloky Erasmus+ a Život na SNP. -->
+    <section class="section" id="aktuality" aria-labelledby="aktuality-nadpis">
+      <div class="container">
+        <div class="news-header">
+          <h2 id="aktuality-nadpis">Z&nbsp;dění ve škole</h2>
+        </div>
+
+        <div class="news-a" data-pripnuto="1">
+          <article class="feature" id="erasmus" aria-roledescription="střídající se články">
+            <a href="#erasmus-clanek">
+              <div class="feature__media">
+                <img
+                  class="feature__img"
+                  src="https://www.zssnp.cz/files/publishing/1000078881_3153.jpg"
+                  alt="Žáci na pobřeží u La Ciotat při setkání Erasmus+"
+                  width="2048" height="1536"
+                  loading="lazy"
+                >
+              </div>
+              <span class="news-card__tag">Erasmus+ KA2 · <time datetime="2026-09-26">26.&nbsp;9.&nbsp;2026</time></span>
+              <h3 class="feature__title">Čtyři země, nové zkušenosti a&nbsp;přátelství</h3>
+            </a>
+            <p class="feature__perex">
+              V&nbsp;týdnu od 26.&nbsp;9. do 2.&nbsp;10.&nbsp;2026 se vybraní žáci 8.&nbsp;a&nbsp;9.&nbsp;tříd v&nbsp;doprovodu tří paní učitelek zúčastnili mezinárodního setkání ve francouzském městě La&nbsp;Ciotat.
+            </p>
+            <a class="text-link" href="#erasmus-clanek">
+              <span>Celý článek</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+            <div class="rotator" aria-label="Přepínání článků">
+              <div class="rotator__dots"></div>
+              <button class="rotator__pause" type="button" aria-pressed="false">Pozastavit</button>
+            </div>
+          </article>
+
+          <div>
+            <ul class="news-list">
+              <li class="news-list__item">
+                <!-- Ilustrační fotka z vánočních dílniček 12. 12. 2024 -->
+                <a class="news-row" href="#aktualita-1" data-perex="Čtvrtek 3.&nbsp;prosince 2026: v&nbsp;16:00 vánoční jarmark ve školní jídelně, v&nbsp;17:00 vystoupení dětí v&nbsp;tělocvičně. Dobrovolné vstupné půjde na nové knihy do školní knihovny.">
+                  <div class="news-row__media">
+                    <img class="news-row__img news-card__img--top" src="https://www.zssnp.cz/files/tinymce/aktuality/V%C3%A1no%C4%8Dn%C3%AD%20d%C3%ADlni%C4%8Dky%20pro%20rodi%C4%8De%20s%20d%C4%9Btmi%20prosinec%202024/IMG_3203.jpg" alt="" width="480" height="640" loading="lazy">
+                  </div>
+                  <div>
+                    <span class="news-card__tag">Pozvánka · <time datetime="2026-12-03">3.&nbsp;12.&nbsp;2026</time></span>
+                    <h3 class="news-row__title">Vánoční odpoledne na ZŠ&nbsp;SNP</h3>
+                  </div>
+                </a>
+              </li>
+              <li class="news-list__item">
+                <!-- Ilustrační fotka z galerie Pasování prvňáčků na čtenáře 2021 -->
+                <a class="news-row" href="#aktualita-2" data-perex="První lekce ve středu 13.&nbsp;ledna 2027 v&nbsp;16:00 v&nbsp;pavilonu 1.&nbsp;stupně (třída 3.C). Sraz v&nbsp;15:55 před hlavním vchodem školy.">
+                  <div class="news-row__media">
+                    <img class="news-row__img" src="https://www.zssnp.cz/files/gallery/pasovani-prvnacku-na-ctenare-2021/20211105_084031.jpg" alt="" width="800" height="600" loading="lazy">
+                  </div>
+                  <div>
+                    <span class="news-card__tag">1.&nbsp;stupeň</span>
+                    <h3 class="news-row__title">Předškoláček 2026/2027</h3>
+                  </div>
+                </a>
+              </li>
+              <li class="news-list__item">
+                <!-- Článek ze zssnp.cz/aktuality-v-nasi-skole/florbalove-okresni-semifinale-8-9-trid-2026-2027 -->
+                <a class="news-row" href="#aktualita-3" data-perex="V&nbsp;pátek 23.&nbsp;10.&nbsp;2026 se výběr žáků 8.–9.&nbsp;tříd zúčastnil okresního semifinále ve florbale v&nbsp;Předměřicích nad Labem. Družstvo skončilo na 3.&nbsp;místě.">
+                  <div class="news-row__media">
+                    <img class="news-row__img" src="https://www.zssnp.cz/files/publishing/img_9002_3157.jpeg" alt="" width="5712" height="4284" loading="lazy">
+                  </div>
+                  <div>
+                    <span class="news-card__tag">Sport · <time datetime="2026-10-27">27.&nbsp;10.&nbsp;2026</time></span>
+                    <h3 class="news-row__title">Florbalové okresní semifinále 8.–9.&nbsp;tříd</h3>
+                  </div>
+                </a>
+              </li>
+            </ul>
+            <div class="news-list__all">
+              <a class="btn btn--outline" href="#vsechny-aktuality">Všechny aktuality</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pás 4 fotek z galerie: vybírá se v systému, ne ručně v kódu -->
+        <div class="photo-strip">
+          <figure class="photo-strip__item">
+            <img class="photo-strip__img" src="https://www.zssnp.cz/files/publishing/p1320944_2738.JPG" alt="Hudební výchova s kytarou" width="5472" height="3080" loading="lazy">
+          </figure>
+          <figure class="photo-strip__item">
+            <img class="photo-strip__img" src="https://www.zssnp.cz/files/publishing/img_4101_2720.jpg" alt="Žáci prezentují projekt" width="4032" height="3024" loading="lazy">
+          </figure>
+          <figure class="photo-strip__item">
+            <img class="photo-strip__img" src="https://www.zssnp.cz/files/publishing/1709749459588_2759.jpg" alt="Třída při výuce" width="4000" height="3000" loading="lazy">
+          </figure>
+          <figure class="photo-strip__item">
+            <img class="photo-strip__img" src="https://www.zssnp.cz/files/publishing/4086f6d9-1f0c-4a92-9e17-ef68089b3b34_2867.JPG" alt="Výuka u interaktivní tabule" width="1600" height="1200" loading="lazy">
+          </figure>
+        </div>
+        <div class="photo-strip__footer">
+          <p class="photo-strip__label">Život na SNP</p>
+          <div class="btn-group">
+            <a class="btn btn--outline" href="#instagram">Instagram školy</a>
+            <a class="btn btn--outline" href="#fotogalerie">Fotogalerie</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Co dělat, když… – texty od Filipa (4. 12. 2026), formuláře ze zssnp.cz/skola/formulare-ke-stazeni.
+         V systému jako seznam „otázka – odpověď – odkaz“, mění ho škola. -->
+    <section class="section section--tight" id="co-delat-kdyz" aria-labelledby="co-delat-nadpis">
+      <div class="container">
+        <div class="upcoming-header">
+          <div>
+            <h2 id="co-delat-nadpis">Co dělat, když…</h2>
+          </div>
+          <a class="text-link" href="#navody-a-formulare">
+            <span>Návody a&nbsp;formuláře</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <ul class="howto">
+          <li class="howto__item">
+            <h3 class="howto__q">…zapomenete heslo do Bakalářů</h3>
+            <p class="howto__a">Obraťte se na pana učitele xxx.</p>
+          </li>
+          <li class="howto__item">
+            <h3 class="howto__q">…zapomenete heslo do školního e-mailu</h3>
+            <p class="howto__a">Obraťte se na pana učitele xxx.</p>
+          </li>
+          <li class="howto__item">
+            <h3 class="howto__q">…chcete zaplatit třídní fond</h3>
+            <p class="howto__a">Platí se přes Bakaláře. Jak na to, ukazuje <a class="howto__link" href="https://www.youtube.com/watch?v=7NsfwSdzJpU">video Bakalářů pro rodiče (2&nbsp;min)</a>.</p>
+          </li>
+          <li class="howto__item">
+            <h3 class="howto__q">…potřebujete uvolnit dítě z&nbsp;tělesné výchovy</h3>
+            <p class="howto__a"><a class="howto__link" href="https://www.zssnp.cz/files/tinymce/dokumenty%20%C5%A1koly/Zadost%20o%20uvolneni%20z%20TV%202025.pdf">Žádost o&nbsp;uvolnění z&nbsp;tělesné výchovy (PDF)</a></p>
+          </li>
+          <li class="howto__item">
+            <h3 class="howto__q">…jedete s&nbsp;dítětem na dovolenou během vyučování</h3>
+            <!-- Komu žádost odevzdat a v jakém předstihu doplní škola -->
+            <p class="howto__a"><a class="howto__link" href="https://www.zssnp.cz/files/tinymce/obr%C3%A1zky/Trash%20Hero/%C5%BD%C3%A1dost%20o%20uvoln%C4%9Bn%C3%AD%20%C5%BE%C3%A1ka%20z%20vyu%C4%8Dov%C3%A1n%C3%AD-nov%C3%A9%202021.pdf">Žádost o&nbsp;uvolnění z&nbsp;vyučování (PDF)</a></p>
+          </li>
+          <li class="howto__item">
+            <h3 class="howto__q">…se ve škole děje něco, o&nbsp;čem se dítě bojí mluvit</h3>
+            <p class="howto__a">Může napsat anonymně do <a class="howto__link" href="#schranka-duvery">Schránky důvěry</a>.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- A3. Zápis do 1. tříd – sezónní pás: zobrazit jen leden–duben -->
+    <section class="section section--warm" id="zapis" aria-labelledby="zapis-nadpis">
+      <div class="container">
+        <div class="enrollment">
+          <div class="enrollment__content">
+            <h2 id="zapis-nadpis">Zápis do 1.&nbsp;tříd 2027/28</h2>
+            <p>
+              Termíny, časté otázky, spádové oblasti a&nbsp;dokumenty ke stažení najdete na stránce zápisu. Pro budoucí prvňáčky pořádáme kroužek Předškoláček.
+            </p>
+            <div class="btn-group">
+              <a class="btn btn--primary" href="#vse-o-zapisu">Vše o&nbsp;zápisu</a>
+              <a class="btn btn--outline" href="#video-prvnacci">Video pro budoucí prvňáčky</a>
+              <a class="btn btn--outline" href="#predskolacek">Předškoláček 2026/2027</a>
+            </div>
+          </div>
+
+          <ul class="enrollment__dates" aria-label="Termíny zápisu">
+            <li class="date-tile">
+              <time datetime="2027-02-05">
+                <span class="date-tile__day-num">5.</span>
+                <span class="date-tile__month">února&nbsp;2027</span>
+              </time>
+              <span class="date-tile__weekday">pátek</span>
+              <span class="date-tile__time">14:00–18:00</span>
+            </li>
+
+            <li class="date-tile">
+              <time datetime="2027-02-06">
+                <span class="date-tile__day-num">6.</span>
+                <span class="date-tile__month">února&nbsp;2027</span>
+              </time>
+              <span class="date-tile__weekday">sobota</span>
+              <span class="date-tile__time">9:00–11:00</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- A4. Proč k nám – stejné texty jako dnes; Slovo ředitelky ve variantě A na úvodu není -->
+    <section class="section section--tight" id="proc-k-nam" aria-labelledby="proc-k-nam-nadpis">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="proc-k-nam-nadpis">Co u&nbsp;nás děti dostanou</h2>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar">
+            <span class="pillar__num">01</span>
+            <h3>Jazyky od první třídy</h3>
+            <p>Angličtina 4×&nbsp;týdně v&nbsp;1.&nbsp;třídách, 2&nbsp;rodilí mluvčí, další cizí jazyky&nbsp;– francouzština, němčina, španělština.</p>
+            <a class="text-link" href="#jazyky">
+              <span>Jak učíme jazyky</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </article>
+
+          <article class="pillar pillar--orange">
+            <span class="pillar__num">02</span>
+            <h3>Podpora pro každého</h3>
+            <p>Individuální podpora, tandemová výuka, školní asistence, psychologická péče a&nbsp;podpora nadaných žáků.</p>
+            <a class="text-link" href="#poradenske-pracoviste">
+              <span>Poradenské pracoviště</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </article>
+
+          <article class="pillar pillar--purple">
+            <span class="pillar__num">03</span>
+            <h3>Škola otevřená Evropě</h3>
+            <p>Erasmus+ výměnné pobyty se zahraničními školami, spolupráce na projektech, zájezdy do Německa, Španělska, Velké Británie.</p>
+            <a class="text-link" href="#erasmus">
+              <span>Projekty Erasmus+</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- A5. Kontakt -->
+    <section class="section section--warm" id="kontakt" aria-labelledby="kontakt-nadpis">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="kontakt-nadpis">Kontakt</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div>
+            <p class="contact-col__label">Adresa</p>
+            <address class="contact-col__main">tř.&nbsp;SNP&nbsp;694/40, 500&nbsp;03 Hradec&nbsp;Králové</address>
+            <div class="map-links">
+            <a class="text-link" href="https://mapy.com/cs/zakladni?source=firm&amp;id=357254&amp;x=15.8562764&amp;y=50.2189830&amp;z=17">
+              <span>Mapy.cz</span>              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+            <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Z%C3%A1kladn%C3%AD%20%C5%A1kola%20t%C5%99.%20SNP%20694%2F40%20Hradec%20Kr%C3%A1lov%C3%A9">
+              <span>Google Mapy</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+            </div>
+          </div>
+
+          <div>
+            <p class="contact-col__label">Telefon a&nbsp;e-mail</p>
+            <div class="contact-col__list">
+              <a class="contact-col__link" href="tel:+420495541388">+420&nbsp;495&nbsp;541&nbsp;388</a>
+              <a class="contact-col__link" href="mailto:skola@zssnp.cz">skola@zssnp.cz</a>
+            </div>
+          </div>
+
+          <div>
+            <p class="contact-col__label">Datová schránka</p>
+            <p class="contact-col__main">zn7mmn5</p>
+            <a class="text-link" href="#kontakty-seznam">
+              <span>Vedení, sekretariát, učitelé</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 11. Patička -->
+  <footer class="site-footer" aria-label="Patička webu">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-col__heading">Škola</h2>
+          <ul class="footer-col__list">
+            <li><a class="footer-col__link" href="#nase-skola">Naše škola</a></li>
+            <li><a class="footer-col__link" href="#vsechny-aktuality">Aktuality</a></li>
+            <li><a class="footer-col__link" href="#zapis">Zápis</a></li>
+            <li><a class="footer-col__link" href="#predskolacek">Předškoláček 2026/2027</a></li>
+            <li><a class="footer-col__link" href="#poradenske-pracoviste">Poradenské pracoviště</a></li>
+            <li><a class="footer-col__link" href="#zakovsky-parlament">Žákovský parlament</a></li>
+            <li><a class="footer-col__link" href="#projekty">Projekty</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-col__heading">Rodiče a&nbsp;žáci</h2>
+          <ul class="footer-col__list">
+            <li><a class="footer-col__link" href="#organizace-roku">Organizace školního roku</a></li>
+            <li><a class="footer-col__link" href="https://bakalari.zssnphk.cz/">Bakaláři</a></li>
+            <li><a class="footer-col__link" href="#tridni-fond">Třídní fond</a></li>
+            <li><a class="footer-col__link" href="#bellhop">BELLHOP&nbsp;– vstup do budovy</a></li>
+            <li><a class="footer-col__link" href="#schranka-duvery">Schránka důvěry</a></li>
+            <li><a class="footer-col__link" href="#pro-ukrajinske-zaky">Pro ukrajinské žáky</a></li>
+            <li><a class="footer-col__link" href="#fotogalerie">Fotogalerie</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-col__heading">Povinné informace</h2>
+          <ul class="footer-col__list">
+            <li><a class="footer-col__link" href="#uredni-deska">Úřední deska</a></li>
+            <li><a class="footer-col__link" href="#povinne-informace">Povinné informace</a></li>
+            <li><a class="footer-col__link" href="#pristupnost">Prohlášení o&nbsp;přístupnosti</a></li>
+            <li><a class="footer-col__link" href="#ochrana-oznamovatelu">Ochrana oznamovatelů</a></li>
+            <li><a class="footer-col__link" href="#gdpr">GDPR</a></li>
+            <li><a class="footer-col__link" href="#podatelna">Podatelna</a></li>
+            <li><a class="footer-col__link" href="#kontakt">Kontakty</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-col__heading">Kontakt</h2>
+          <ul class="footer-col__list">
+            <li><a class="footer-col__link" href="tel:+420495541388">+420&nbsp;495&nbsp;541&nbsp;388</a></li>
+            <li><a class="footer-col__link" href="mailto:skola@zssnp.cz">skola@zssnp.cz</a></li>
+          </ul>
+          <p class="footer-col__text">Úřední hodiny: pondělí 8:00–10:00<br>Datová schránka: zn7mmn5</p>
+        </div>
+      </div>
+
+      <ul class="footer-logos" aria-label="Partneři školy">
+        <li><a class="footer-logo footer-logo--text" href="#erasmus">Erasmus+</a></li>
+        <li><a class="footer-logo footer-logo--text" href="#etwinning">eTwinning</a></li>
+        <li><a class="footer-logo" href="#unesco"><img src="https://www.zssnp.cz/files/tinymce/obr%C3%A1zky/UNESCO.JPG" alt="UNESCO – přidružené školy" width="409" height="295" loading="lazy"></a></li>
+        <li><a class="footer-logo" href="#partneri-granty"><img src="https://www.zssnp.cz/files/tinymce/obr%C3%A1zky/Trash%20Hero/EU%20-%20logo.jpg" alt="Financováno Evropskou unií" width="370" height="66" loading="lazy"></a></li>
+      </ul>
+
+      <div class="footer-bottom">
+        <p>©&nbsp;2026 Základní škola Hradec Králové, tř.&nbsp;SNP&nbsp;694/40, 500&nbsp;03 Hradec&nbsp;Králové</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const panels = [
+        { toggle: document.querySelector('.menu-toggle'), panel: document.getElementById('mobilni-menu') },
+        { toggle: document.querySelector('.search-toggle'), panel: document.getElementById('hledani'), focus: '#hledani-pole' }
+      ].filter(function (p) { return p.toggle && p.panel; });
+
+      function isOpen(p) {
+        return p.toggle.getAttribute('aria-expanded') === 'true';
+      }
+
+      function setState(p, open) {
+        p.toggle.setAttribute('aria-expanded', String(open));
+        p.panel.hidden = !open;
+        p.panel.classList.toggle('is-open', open);
+        if (open && p.focus) {
+          p.panel.querySelector(p.focus).focus();
+        }
+      }
+
+      panels.forEach(function (p) {
+        p.toggle.addEventListener('click', function () {
+          const open = !isOpen(p);
+          panels.forEach(function (other) {
+            if (other !== p) setState(other, false);
+          });
+          setState(p, open);
+        });
+
+        p.panel.addEventListener('click', function (event) {
+          if (event.target.closest('a')) {
+            setState(p, false);
+          }
+        });
+      });
+
+      document.addEventListener('keydown', function (event) {
+        if (event.key !== 'Escape') return;
+        panels.forEach(function (p) {
+          if (isOpen(p)) {
+            setState(p, false);
+            p.toggle.focus();
+          }
+        });
+      });
+
+      /* V náhledu se nehledá: formulář jen neodešle stránku pryč */
+      document.querySelectorAll('form[role="search"]').forEach(function (form) {
+        form.addEventListener('submit', function (event) {
+          event.preventDefault();
+        });
+      });
+    })();
+  </script>
+  <script>
+    /* Rozbalovací menu Pro rodiče / Škola: otevírá se kliknutím, Esc nebo klik mimo zavře.
+       Fotka se mění při najetí nebo fokusu na odkaz; sama se netočí. */
+    (function () {
+      var toggles = [].slice.call(document.querySelectorAll('.primary-nav__toggle'));
+      var searchToggle = document.querySelector('.search-toggle');
+
+      function panelOf(btn) { return document.getElementById(btn.getAttribute('aria-controls')); }
+
+      function showPhoto(panel, i) {
+        var imgs = panel.querySelectorAll('.mega__img');
+        for (var k = 0; k < imgs.length; k++) {
+          imgs[k].classList.remove('is-active');
+          if (k === i) { void imgs[k].offsetWidth; imgs[k].classList.add('is-active'); }
+        }
+        panel.dataset.foto = String(i);
+      }
+
+      function setMega(btn, open) {
+        var panel = panelOf(btn);
+        btn.setAttribute('aria-expanded', String(open));
+        panel.hidden = !open;
+        panel.classList.toggle('is-open', open);
+        if (open) showPhoto(panel, 0);
+      }
+
+      function closeAll(except) {
+        toggles.forEach(function (b) { if (b !== except && b.getAttribute('aria-expanded') === 'true') setMega(b, false); });
+      }
+
+      toggles.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var open = btn.getAttribute('aria-expanded') !== 'true';
+          closeAll(btn);
+          if (open && searchToggle && searchToggle.getAttribute('aria-expanded') === 'true') searchToggle.click();
+          setMega(btn, open);
+        });
+      });
+
+      document.querySelectorAll('.mega').forEach(function (panel) {
+        panel.querySelectorAll('[data-foto]').forEach(function (a) {
+          var i = parseInt(a.getAttribute('data-foto'), 10);
+          ['mouseenter', 'focus'].forEach(function (ev) {
+            a.addEventListener(ev, function () { if (panel.dataset.foto !== String(i)) showPhoto(panel, i); });
+          });
+          a.addEventListener('click', function () { closeAll(); });
+        });
+      });
+
+      if (searchToggle) searchToggle.addEventListener('click', function () { closeAll(); });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key !== 'Escape') return;
+        toggles.forEach(function (b) { if (b.getAttribute('aria-expanded') === 'true') { setMega(b, false); b.focus(); } });
+      });
+
+      document.addEventListener('click', function (e) { if (!e.target.closest('.site-header')) closeAll(); });
+
+      /* Mobilní menu: sbalovací skupiny */
+      document.querySelectorAll('.mm-toggle').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var open = b.getAttribute('aria-expanded') !== 'true';
+          b.setAttribute('aria-expanded', String(open));
+          document.getElementById(b.getAttribute('aria-controls')).hidden = !open;
+        });
+      });
+
+      /* Jen pro náhled: ?otevrit=pro-rodice | skola | mobil otevře menu pro snímek obrazovky */
+      var o = new URLSearchParams(location.search).get('otevrit');
+      if (o === 'mobil') { var m = document.querySelector('.menu-toggle'); if (m) m.click(); }
+      else if (o) { var b = document.querySelector('[aria-controls="mega-' + o + '"]'); if (b) setMega(b, true); }
+    })();
+  </script>
+  <script>
+    /* Střídání článků: v systému se plní z aktualit (vybraný článek + 3 nejnovější). Perex mají jen články, které ho v systému mají. */
+    (function () {
+      var wrap = document.querySelector('.news-a'); if (!wrap) return;
+      var feat = wrap.querySelector('.feature'), rows = wrap.querySelectorAll('.news-row');
+      var fa = feat.querySelector('a'), fimg = feat.querySelector('.feature__img');
+      var items = [{ href: fa.getAttribute('href'), src: fimg.src, tag: feat.querySelector('.news-card__tag').innerHTML,
+                     title: feat.querySelector('.feature__title').innerHTML, perex: feat.querySelector('.feature__perex').innerHTML }];
+      rows.forEach(function (r) {
+        items.push({ href: r.getAttribute('href'), src: r.querySelector('img').src, tag: r.querySelector('.news-card__tag').innerHTML,
+                     title: r.querySelector('.news-row__title').innerHTML, perex: r.getAttribute('data-perex') || '' });
+      });
+      // obsah velkého článku zabalit, ať se dá plynule vyměnit
+      var swap = document.createElement('div'); swap.className = 'feature__swap';
+      while (feat.firstChild && !(feat.firstChild.classList && feat.firstChild.classList.contains('rotator'))) swap.appendChild(feat.firstChild);
+      feat.insertBefore(swap, feat.firstChild);
+      var links = feat.querySelectorAll('a[href]'), perex = feat.querySelector('.feature__perex');
+      var dots = feat.querySelector('.rotator__dots'), pauseBtn = feat.querySelector('.rotator__pause');
+      items.forEach(function (it, i) {
+        var b = document.createElement('button'); b.type = 'button'; b.className = 'rotator__dot';
+        b.setAttribute('aria-label', 'Článek ' + (i + 1) + ' ze ' + items.length);
+        b.addEventListener('click', function () { show(i, true); });
+        dots.appendChild(b);
+      });
+      var cur = 0, paused = window.matchMedia('(prefers-reduced-motion: reduce)').matches, hover = false, timer;
+      function fill(i) {
+        var it = items[i];
+        links.forEach(function (a) { a.setAttribute('href', it.href); });
+        fimg.src = it.src; fimg.alt = '';
+        feat.querySelector('.news-card__tag').innerHTML = it.tag;
+        feat.querySelector('.feature__title').innerHTML = it.title;
+        perex.innerHTML = it.perex;
+        for (var k = 1; k < items.length; k++) {
+          var o = items[(i + k) % items.length], r = rows[k - 1];
+          r.setAttribute('href', o.href); r.querySelector('img').src = o.src;
+          r.querySelector('.news-card__tag').innerHTML = o.tag; r.querySelector('.news-row__title').innerHTML = o.title;
+        }
+        dots.querySelectorAll('.rotator__dot').forEach(function (d, k) { d.setAttribute('aria-current', k === i ? 'true' : 'false'); });
+        cur = i;
+      }
+      function show(i, user) {
+        if (user) { paused = true; syncPause(); }
+        if (i === cur) return;
+        wrap.classList.add('is-fading');
+        setTimeout(function () { fill(i); wrap.classList.remove('is-fading'); }, 350);
+      }
+      function syncPause() {
+        pauseBtn.textContent = paused ? 'Spustit' : 'Pozastavit';
+        pauseBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+      }
+      pauseBtn.addEventListener('click', function () { paused = !paused; syncPause(); });
+      wrap.addEventListener('mouseenter', function () { hover = true; });
+      wrap.addEventListener('mouseleave', function () { hover = false; });
+      wrap.addEventListener('focusin', function () { hover = true; });
+      wrap.addEventListener('focusout', function () { hover = false; });
+      timer = setInterval(function () { if (!paused && !hover && !document.hidden) show((cur + 1) % items.length); }, 7000);
+      // Připnutý článek (v systému zaškrtávátko „Připnout na úvod“): drží se velký vlevo, nic se nestřídá
+      var pin = wrap.getAttribute('data-pripnuto');
+      if (pin !== null) {
+        clearInterval(timer); fill(+pin);
+        feat.querySelector('.rotator').hidden = true;
+        var b = document.createElement('span'); b.className = 'pin-badge'; b.textContent = 'Připnuto';
+        feat.querySelector('.feature__media').appendChild(b);
+        return;
+      }
+      fill(0); syncPause();
+    })();
+  </script>
+  <script>
+    (function () {
+      var bar = document.getElementById('akutni-oznameni'); if (!bar) return;
+      var key = 'oznameni-zavreno-' + bar.getAttribute('data-id');
+      try { if (sessionStorage.getItem(key)) bar.hidden = true; } catch (e) {}
+      bar.querySelector('.alert-bar__close').addEventListener('click', function () {
+        bar.hidden = true; try { sessionStorage.setItem(key, '1'); } catch (e) {}
+      });
+    })();
+  </script>
+
+  <script>
+    (function () {
+      var feat = document.querySelector('.feature'); if (!feat) return;
+      function rovnat() {
+        var swap = feat.querySelector('.feature__swap'); if (!swap) return;
+        var t = swap.querySelector('.feature__title'), p = swap.querySelector('.feature__perex'), g = swap.querySelector('.news-card__tag');
+        var puv = [t.innerHTML, p.innerHTML, g.innerHTML], sady = [puv], max = 0;
+        document.querySelectorAll('.news-a .news-row').forEach(function (r) {
+          sady.push([r.querySelector('.news-row__title').innerHTML, r.getAttribute('data-perex') || '', r.querySelector('.news-card__tag').innerHTML]);
+        });
+        swap.style.minHeight = '';
+        sady.forEach(function (s) { t.innerHTML = s[0]; p.innerHTML = s[1]; g.innerHTML = s[2]; max = Math.max(max, swap.offsetHeight); });
+        t.innerHTML = puv[0]; p.innerHTML = puv[1]; g.innerHTML = puv[2];
+        swap.style.minHeight = max + 'px';
+      }
+      (document.fonts ? document.fonts.ready : Promise.resolve()).then(rovnat);
+      var tm; window.addEventListener('resize', function () { clearTimeout(tm); tm = setTimeout(rovnat, 150); });
+    })();
+  </script>
+
+  <!-- VYSKAKOVACÍ DŮLEŽITÁ ZPRÁVA (verze 5, Filip 6. 12. 2026) – jen na opravdu důležité věci (uzavření školy, mimořádná změna výuky).
+       V administraci: nadpis, text, odkaz, zobrazit od–do, ID zprávy. Ukáže se při otevření webu; po „Rozumím“ se stejná zpráva
+       v tom prohlížeči už neukáže (na živém webu localStorage podle ID zprávy; v náhledu sessionStorage, aby šla po zavření souboru vidět znovu).
+       Esc nebo „Více informací“ zavře okno jen na teď – dokud rodič neklikne na „Rozumím“, ukáže se při dalším otevření znovu.
+       data-aktivni="ne" = žádná zpráva není zadaná, okno se nezobrazí. -->
+  <dialog class="notice" id="dulezita-zprava" aria-labelledby="zprava-nadpis" aria-describedby="zprava-text" data-id="ukazka-1" data-aktivni="ne">
+    <div class="notice__stripe" aria-hidden="true"></div>
+    <div class="notice__body">
+      <p class="notice__badge">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg>
+        Důležitá zpráva
+      </p>
+      <h2 id="zprava-nadpis">Místo pro nadpis zprávy</h2>
+      <p id="zprava-text">Sem škola napíše mimořádnou zprávu pro rodiče, např. uzavření školy nebo výpadek obědů. Text i dobu zobrazení zadá škola.</p>
+      <p class="notice__date">Zveřejněno: [DOPLNIT datum]</p>
+      <div class="notice__actions">
+        <button class="btn btn--dark" type="button" data-rozumim>Rozumím</button>
+        <a class="btn btn--outline" href="#oznameni" data-vice>Více informací</a>
+      </div>
+    </div>
+  </dialog>
+  <script>
+    (function () {
+      var d = document.getElementById('dulezita-zprava');
+      if (!d || d.dataset.aktivni !== 'ano' || typeof d.showModal !== 'function') return;
+      var klic = 'snp-zprava-' + d.dataset.id;
+      try { if (sessionStorage.getItem(klic)) return; } catch (e) {}
+      d.showModal();
+      d.querySelector('[data-rozumim]').focus();
+      d.querySelector('[data-rozumim]').addEventListener('click', function () {
+        try { sessionStorage.setItem(klic, '1'); } catch (e) {}
+        d.close();
+      });
+      d.querySelector('[data-vice]').addEventListener('click', function () { d.close(); });
+    })();
+  </script>
+  <script>
+    /* Verze 6: střídání úvodních fotek. 7 s na snímek; pauza malým tlačítkem v rohu a při najetí myší na fotku;
+       při „omezit pohyb“ v systému se samo nespustí (tlačítko pak ukazuje „Spustit“).
+       Jen pro náhled: ?snimek=2 ukáže 2. snímek a zastaví střídání (kvůli obrázkům náhledu, na ostrém webu nebude). */
+    (function () {
+      var box = document.querySelector('.slides'); if (!box) return;
+      var slides = box.querySelectorAll('.slide');
+      var btn = box.querySelector('.slides__pause'), track = box.querySelector('.slides__track');
+      var IKONA_PAUZA = btn.querySelector('svg').outerHTML, IKONA_PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14l11-7z"/></svg>';
+      var cur = 0, hover = false, frozen = false;
+      var paused = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function show(i) {
+        slides.forEach(function (s, k) { s.classList.toggle('is-active', k === i); });
+        cur = i;
+      }
+      function sync() {
+        var txt = paused ? 'Spustit střídání fotek' : 'Pozastavit střídání fotek';
+        btn.innerHTML = (paused ? IKONA_PLAY : IKONA_PAUZA) + '<span class="sr-only6">' + txt + '</span>'; btn.title = txt;
+        track.setAttribute('aria-live', paused ? 'polite' : 'off');
+      }
+      btn.addEventListener('click', function () { paused = !paused; sync(); });
+      // zastavit při najetí myší na fotku; tlačítko samo nic nezastavuje (jinak by po kliknutí na „Spustit“ stálo dál)
+      track.addEventListener('mouseenter', function () { hover = true; });
+      track.addEventListener('mouseleave', function () { hover = false; });
+      setInterval(function () { if (!paused && !hover && !frozen && !document.hidden) show((cur + 1) % slides.length); }, 7000);
+      var m = new URLSearchParams(location.search).get('snimek');
+      if (m) { frozen = true; show(Math.max(0, Math.min(slides.length, +m) - 1)); }
+      sync();
+      // jen pro náhled: ?otevrit=mobil-skola otevře mobilní menu s rozbalenou Školou (kvůli obrázku nové kategorie)
+      if (new URLSearchParams(location.search).get('otevrit') === 'mobil-skola') {
+        document.querySelector('.menu-toggle').click(); document.querySelector('[aria-controls="mm-skola"]').click();
+      }
+    })();
+  </script>
+</body>
+</html>
