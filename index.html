@@ -21,55 +21,64 @@
   a.karta strong { color: #0066A6; }
   a.karta span { display: block; color: #5b6475; font-size: .9rem; }
   .verze--nova a.karta strong { font-size: 1.05rem; }
+  li.hlavni { grid-column: 1 / -1; }
+  a.karta--hlavni { padding: 16px 20px; border: 0; background: #14284B; }
+  a.karta--hlavni strong { color: #fff; font-size: 1.15rem; }
+  .verze--nova a.karta--hlavni strong { font-size: 1.3rem; }
+  a.karta--hlavni span { color: #dfe7f3; }
+  a.karta--hlavni:hover, a.karta--hlavni:focus-visible { background: #0066A6; }
+  a.karta--hlavni:focus-visible { outline: 3px solid #FF9624; outline-offset: 2px; }
 </style>
 </head>
 <body>
 <h1>Návrh nového webu ZŠ SNP</h1>
 <p class="pozn">Pracovní náhledy úvodní stránky, ne ostrý web. Menu v hlavičce jde rozkliknout. Nejnovější verze je nahoře.</p>
 
-  <section class="verze verze--nova" id="filipspokojen1">
-    <h2>Filipspokojen1 <em>nejnovější</em></h2>
-    <p class="kdy">verze 6 · 10. 12. 2026</p>
-    <p>Nová horní lišta s telefonem, e-mailem a ikonami; úvodní fotky se střídají (Jazyky, Podpora, Evropa, Sport, Kroužky, Akce školy) a jdou pozastavit; v menu Škola Poradenství a podpora.</p>
+  <section class="verze verze--nova" id="verze-6">
+    <h2>Verze 6 <em>nejnovější</em></h2>
+    <p class="kdy">10. 12. 2026</p>
+    <p>Nová horní lišta s telefonem, e-mailem a ikonami; úvodní fotky se střídají (Jazyky, Podpora, Evropa, Sport, Kroužky, Akce školy).</p>
     <ul>
-      <li><a class="karta" href="filipspokojen1/1-s-tlacitkem-zapis/"><strong>S tlačítkem Zápis</strong><span>Leden–duben: tlačítko Zápis v hlavičce a sekce Zápis</span></a></li>
-      <li><a class="karta" href="filipspokojen1/2-bez-tlacitka/"><strong>Bez tlačítka</strong><span>Zbytek roku</span></a></li>
-      <li><a class="karta" href="filipspokojen1/3-pripnuty-clanek/"><strong>S připnutým článkem</strong><span>Důležitý článek nahoře mezi aktualitami</span></a></li>
-      <li><a class="karta" href="filipspokojen1/4-vystrazny-pruh/"><strong>S výstražným pruhem</strong><span>Pruh s upozorněním pod hlavičkou</span></a></li>
-      <li><a class="karta" href="filipspokojen1/5-dulezita-zprava/"><strong>S vyskakovací důležitou zprávou</strong><span>Okno při otevření, po „Rozumím“ zmizí</span></a></li>
-      <li><a class="karta karta--menu" href="filipspokojen1/menu/menu-pro-rodice.png"><strong>Menu Rodiče a žáci (počítač)</strong></a></li>
-      <li><a class="karta karta--menu" href="filipspokojen1/menu/menu-skola.png"><strong>Menu Škola (počítač)</strong></a></li>
-      <li><a class="karta karta--menu" href="filipspokojen1/menu/menu-mobil.png"><strong>Menu na mobilu</strong></a></li>
-      <li><a class="karta karta--menu" href="filipspokojen1/menu/menu-mobil-skola.png"><strong>Menu na mobilu – Škola rozbalená</strong></a></li>
+      <li class="hlavni"><a class="karta karta--hlavni" href="verze-6/1-s-tlacitkem-zapis/"><strong>S tlačítkem Zápis → otevřít náhled</strong><span>Leden–duben: tlačítko Zápis v hlavičce a sekce Zápis</span></a></li>
+      <li><a class="karta" href="verze-6/2-bez-tlacitka/"><strong>Bez tlačítka</strong><span>Zbytek roku</span></a></li>
+      <li><a class="karta" href="verze-6/3-pripnuty-clanek/"><strong>S připnutým článkem</strong><span>Důležitý článek nahoře mezi aktualitami</span></a></li>
+      <li><a class="karta" href="verze-6/4-vystrazny-pruh/"><strong>S výstražným pruhem</strong><span>Pruh s upozorněním pod hlavičkou</span></a></li>
+      <li><a class="karta" href="verze-6/5-dulezita-zprava/"><strong>S vyskakovací důležitou zprávou</strong><span>Okno při otevření, po „Rozumím“ zmizí</span></a></li>
+      <li><a class="karta karta--menu" href="verze-6/menu/menu-pro-rodice.png"><strong>Menu Rodiče a žáci (počítač)</strong></a></li>
+      <li><a class="karta karta--menu" href="verze-6/menu/menu-skola.png"><strong>Menu Škola (počítač)</strong></a></li>
+      <li><a class="karta karta--menu" href="verze-6/menu/menu-druzina.png"><strong>Menu Družina (počítač)</strong></a></li>
+      <li><a class="karta karta--menu" href="verze-6/menu/menu-jidelna.png"><strong>Menu Jídelna (počítač)</strong></a></li>
+      <li><a class="karta karta--menu" href="verze-6/menu/menu-krouzky.png"><strong>Menu Kroužky (počítač)</strong></a></li>
+      <li><a class="karta karta--menu" href="verze-6/menu/menu-mobil.png"><strong>Menu na mobilu</strong></a></li>
+      <li><a class="karta karta--menu" href="verze-6/menu/menu-mobil-skola.png"><strong>Menu na mobilu – Škola rozbalená</strong></a></li>
     </ul>
   </section>
-  <section class="verze" id="filipok2">
-    <h2>Filipok2</h2>
-    <p class="kdy">verze 5 · 6. 12. 2026</p>
+  <section class="verze" id="verze-5">
+    <h2>Verze 5</h2>
+    <p class="kdy">6. 12. 2026</p>
     <p>Jedna úvodní fotka, velké dlaždice s logy, barevnější vzhled.</p>
     <ul>
-      <li><a class="karta" href="filipok2/1-s-tlacitkem-zapis/"><strong>S tlačítkem Zápis</strong><span>Leden–duben: tlačítko Zápis v hlavičce a sekce Zápis</span></a></li>
-      <li><a class="karta" href="filipok2/2-bez-tlacitka/"><strong>Bez tlačítka</strong><span>Zbytek roku</span></a></li>
-      <li><a class="karta" href="filipok2/3-pripnuty-clanek/"><strong>S připnutým článkem</strong><span>Důležitý článek nahoře mezi aktualitami</span></a></li>
-      <li><a class="karta" href="filipok2/4-vystrazny-pruh/"><strong>S výstražným pruhem</strong><span>Pruh s upozorněním pod hlavičkou</span></a></li>
-      <li><a class="karta" href="filipok2/5-dulezita-zprava/"><strong>S vyskakovací důležitou zprávou</strong><span>Okno při otevření, po „Rozumím“ zmizí</span></a></li>
-      <li><a class="karta karta--menu" href="filipok2/menu/menu-pro-rodice.png"><strong>Menu Rodiče a žáci (počítač)</strong></a></li>
-      <li><a class="karta karta--menu" href="filipok2/menu/menu-mobil.png"><strong>Menu na mobilu</strong></a></li>
+      <li class="hlavni"><a class="karta karta--hlavni" href="verze-5/1-s-tlacitkem-zapis/"><strong>S tlačítkem Zápis → otevřít náhled</strong><span>Leden–duben: tlačítko Zápis v hlavičce a sekce Zápis</span></a></li>
+      <li><a class="karta" href="verze-5/2-bez-tlacitka/"><strong>Bez tlačítka</strong><span>Zbytek roku</span></a></li>
+      <li><a class="karta" href="verze-5/3-pripnuty-clanek/"><strong>S připnutým článkem</strong><span>Důležitý článek nahoře mezi aktualitami</span></a></li>
+      <li><a class="karta" href="verze-5/4-vystrazny-pruh/"><strong>S výstražným pruhem</strong><span>Pruh s upozorněním pod hlavičkou</span></a></li>
+      <li><a class="karta" href="verze-5/5-dulezita-zprava/"><strong>S vyskakovací důležitou zprávou</strong><span>Okno při otevření, po „Rozumím“ zmizí</span></a></li>
+      <li><a class="karta karta--menu" href="verze-5/menu/menu-pro-rodice.png"><strong>Menu Rodiče a žáci (počítač)</strong></a></li>
+      <li><a class="karta karta--menu" href="verze-5/menu/menu-mobil.png"><strong>Menu na mobilu</strong></a></li>
     </ul>
   </section>
-  <section class="verze" id="filipsoso3">
-    <h2>Filipsoso3</h2>
-    <p class="kdy">verze 4 · 5.–6. 12. 2026</p>
-    <p>Verze po kritice Gemini, ze které vychází verze 5.</p>
+  <section class="verze" id="verze-4">
+    <h2>Verze 4</h2>
+    <p class="kdy">5.–6. 12. 2026</p>
     <ul>
-      <li><a class="karta" href="filipsoso3/1-s-tlacitkem-zapis/"><strong>S tlačítkem Zápis</strong><span>Leden–duben: tlačítko Zápis v hlavičce a sekce Zápis</span></a></li>
-      <li><a class="karta" href="filipsoso3/2-bez-tlacitka/"><strong>Bez tlačítka</strong><span>Zbytek roku</span></a></li>
-      <li><a class="karta" href="filipsoso3/3-pripnuty-clanek/"><strong>S připnutým článkem</strong><span>Důležitý článek nahoře mezi aktualitami</span></a></li>
-      <li><a class="karta" href="filipsoso3/4-vystrazny-pruh/"><strong>S výstražným pruhem</strong><span>Pruh s upozorněním pod hlavičkou</span></a></li>
-      <li><a class="karta karta--menu" href="filipsoso3/menu/menu-pro-rodice.png"><strong>Menu Rodiče a žáci (počítač)</strong></a></li>
-      <li><a class="karta karta--menu" href="filipsoso3/menu/menu-skola.png"><strong>Menu Škola (počítač)</strong></a></li>
-      <li><a class="karta karta--menu" href="filipsoso3/menu/menu-kontakty.png"><strong>Menu Kontakty (počítač)</strong></a></li>
-      <li><a class="karta karta--menu" href="filipsoso3/menu/menu-mobil.png"><strong>Menu na mobilu</strong></a></li>
+      <li class="hlavni"><a class="karta karta--hlavni" href="verze-4/1-s-tlacitkem-zapis/"><strong>S tlačítkem Zápis → otevřít náhled</strong><span>Leden–duben: tlačítko Zápis v hlavičce a sekce Zápis</span></a></li>
+      <li><a class="karta" href="verze-4/2-bez-tlacitka/"><strong>Bez tlačítka</strong><span>Zbytek roku</span></a></li>
+      <li><a class="karta" href="verze-4/3-pripnuty-clanek/"><strong>S připnutým článkem</strong><span>Důležitý článek nahoře mezi aktualitami</span></a></li>
+      <li><a class="karta" href="verze-4/4-vystrazny-pruh/"><strong>S výstražným pruhem</strong><span>Pruh s upozorněním pod hlavičkou</span></a></li>
+      <li><a class="karta karta--menu" href="verze-4/menu/menu-pro-rodice.png"><strong>Menu Rodiče a žáci (počítač)</strong></a></li>
+      <li><a class="karta karta--menu" href="verze-4/menu/menu-skola.png"><strong>Menu Škola (počítač)</strong></a></li>
+      <li><a class="karta karta--menu" href="verze-4/menu/menu-kontakty.png"><strong>Menu Kontakty (počítač)</strong></a></li>
+      <li><a class="karta karta--menu" href="verze-4/menu/menu-mobil.png"><strong>Menu na mobilu</strong></a></li>
     </ul>
   </section>
 </body>
