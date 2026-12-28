@@ -2498,6 +2498,12 @@
       .slides__pause { top: auto; bottom: calc(var(--prekryv) + 12px); right: 20px; }
     }
     @media (min-width: 721px) { .slides__pause { right: max(var(--container-pad), calc((100% - var(--container-max)) / 2)); } }
+    @media (min-width: 721px) {   /* úvodní fotka má stejné okraje jako karta pod ní (Filip 28. 12. 2026); na mobilu zůstává od kraje ke kraji */
+      .hero--a .hero__media { --okraj: max(var(--container-pad), calc((100% - var(--container-max)) / 2)); width: auto; margin: 20px var(--okraj) 0; border-radius: var(--radius-l); }
+      .slide__wrap > .container { max-width: none; padding-inline: clamp(24px, 2.4vw, 48px); }
+      .slides__pause { right: clamp(24px, 2.4vw, 48px); }
+    }
+    @media (min-width: 961px) { .hero--a .hero__media { height: calc(100vh - 20.5rem - 20px); } }   /* o horní mezeru nižší, ať dlaždice zůstanou na první obrazovce */
     .bez-prechodu .slide { transition: none !important; }   /* jen pro obrázky náhledu (?snimek=N) */
     /* Krátká zpráva u stránek, které dnešní web nemá (jen v náhledu) */
     .nahled-zprava { position: fixed; z-index: 1000; left: 50%; bottom: 24px; transform: translateX(-50%); width: max-content; max-width: calc(100% - 32px);
