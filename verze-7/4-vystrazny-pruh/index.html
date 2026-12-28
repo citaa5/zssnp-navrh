@@ -2446,58 +2446,7 @@
     /* Z dění ve škole: odkazy na akce a soutěže vpravo od nadpisu */
     .news-header__odkazy { display: flex; flex-wrap: wrap; gap: 0 24px; margin: 0; padding: 0; list-style: none; }
 
-    /* ===== VERZE 7 (Filip 28. 12. 2026): celá šířka obrazovky =====
-       Od 1241 px drží boky jen úzký okraj; na velkém monitoru roste i písmo a všechno v rem, aby řádky nebyly dlouhé a karty prázdné.
-       Písmo roste od 1440 px (100 %) nejvýš na 125 %; násobí se uživatelovým nastavením, takže zvětšení písma v prohlížeči dál funguje. */
-    @media (min-width: 1241px) {
-      :root { --container-max: 2080px; --container-pad: clamp(28px, calc(28px + (100vw - 1241px) * .07), 84px); }
-    }
-    @media (min-width: 1441px) {
-      html { font-size: clamp(100%, calc(100% + (100vw - 1440px) * .0043), 125%); }
-      .primary-nav__link { padding-inline: .75rem; font-size: 1.0625rem; }
-      .brand__logo { height: 3.25rem; }
-      .hero__card { padding: 2.5rem 3.5rem 2.25rem; column-gap: 5rem; }
-      .hero__lead { max-width: 46rem; font-size: 1.375rem; }
-      .tiles .tile { min-height: 6rem; padding: 1rem 1.5rem; gap: 1.125rem; }
-      .tiles .tile__mark, .tiles .tile__mark img, .tiles .tile__mark svg { width: 3.5rem; height: 3.5rem; }
-      .tiles .tile--strava .tile__mark img { width: 3rem; height: 3rem; }
-      .tiles .tile--bellhop .tile__mark img { width: 3.25rem; height: 3.25rem; }
-      .tiles .tile__title { font-size: 1.25rem; }
-      .upcoming { gap: 1.125rem; }
-      .upcoming .event { padding: 2rem 1.375rem 1.625rem; }
-      .event__date { font-size: 2.25rem; }
-      .event__title { font-size: 1.125rem; }
-      .news-a { grid-template-columns: 1.2fr 1fr; gap: 4rem; }
-      .feature__media { aspect-ratio: 16 / 9; }
-      .feature__perex { max-width: 46rem; }
-      .news-row { grid-template-columns: 13rem 1fr; gap: 1.75rem; padding-block: 1.5rem; }
-      .news-row__title { font-size: 1.3125rem; }
-      .photo-strip { gap: 1rem; }
-      .howto, .pillars-grid { gap: 1.25rem; }
-      .howto__item { padding: 1.625rem 1.75rem; }
-      .pillar, .pillar--orange, .pillar--purple { padding: 2.625rem 2.25rem 2rem; }
-      .enrollment__content p:not(.eyebrow) { max-width: 46rem; }
-      .date-tile { padding: 2.5rem 1.5rem; }
-    }
-    @media (min-width: 961px) {
-      .hero--a .hero__media { height: calc(100vh - 20.5rem); max-height: 820px; }
-      /* slovo dole u karty: zakrývá trička a zeď, ne tváře */
-      .slide__wrap { align-items: flex-end; padding: 0 0 2rem; }
-      .slide__label { padding: 1.25rem 2.75rem 1.5rem 2rem; }
-    }
-    @media (min-width: 961px) and (max-height: 760px) {
-      .slide__wrap { padding-bottom: 1rem; }
-      .slide__label { padding: .75rem 2rem .875rem 1.5rem; border-radius: 44px 10px 44px 10px; gap: 2px; }
-      .slide__label::before { left: 24px; top: -44px; width: 32px; height: 37px; }
-      .slide__word { font-size: 2.5rem; }
-      .slide__sub { font-size: 1rem; }
-    }
-    @media (max-width: 720px) {   /* mobil: slovo nahoře na obloze a zdi, žáci pod ním; pauza dole vpravo */
-      .slide__wrap { align-items: flex-start; padding: 54px 0 0; }
-      .slide--dole .slide__wrap { align-items: flex-end; padding: 0 0 16px; }
-      .slides__pause { top: auto; bottom: calc(var(--prekryv) + 12px); right: 20px; }
-    }
-    @media (min-width: 721px) { .slides__pause { right: max(var(--container-pad), calc((100% - var(--container-max)) / 2)); } }
+    /* ===== VERZE 7 ===== */
     .bez-prechodu .slide { transition: none !important; }   /* jen pro obrázky náhledu (?snimek=N) */
     /* Krátká zpráva u stránek, které dnešní web nemá (jen v náhledu) */
     .nahled-zprava { position: fixed; z-index: 1000; left: 50%; bottom: 24px; transform: translateX(-50%); width: max-content; max-width: calc(100% - 32px);
@@ -2525,7 +2474,7 @@
 
   <!-- 1. Horní lišta – VERZE 6 (10. 12. 2026): princip z gjkt.cz (kontakt vlevo, ikony vpravo), barvy z loga ZŠ SNP.
        Tmavě modrá z loga, ne červená: červená je na webu jen pro výstrahy. Proužek dole = čtyři barvy loga.
-       Facebook není (Filip 28. 12. 2026). Ikony: Instagram = oficiální značka v jednobarevné bílé podobě (tvary Simple Icons, CC0; pravidla Meta jednobarevnou verzi dovolují);
+       Facebook není. Ikony: Instagram = oficiální značka v jednobarevné bílé podobě (tvary Simple Icons, CC0; pravidla Meta jednobarevnou verzi dovolují);
        Bakaláři = jednobarevný symbol z bakalari.cz (jako v dlaždici); Jídelna = plná ikona příboru z Material Icons (Apache 2.0) – Strava.cz jednobarevnou značku nemá.
        Rozmístění učeben = ikona plánku z Material Icons i s textem (samotnou ikonu by rodič nepoznal); na mobilu je v menu.
        Odkazy na sítě jsou ty z menu dnešního zssnp.cz (ověřeno 10. 12. 2026). YouTube: škola vlastní kanál nemá → ikona není ([DOPLNIT], kdyby kanál vznikl).
@@ -3053,7 +3002,7 @@
   </header>
 
   <main id="hlavni-obsah">
-    <!-- VERZE 7 (28. 12. 2026): celá šířka obrazovky, bez Facebooku, funkční odkazy, zmenšené fotky, nový zápis; zbytek = verze 6 -->
+    <!-- VERZE 7: verze 6 s drobnými úpravami – bez Facebooku, funkční odkazy, bez fotky se jménem, text zápisu -->
     <!-- VERZE 6 (10. 12. 2026): nová horní lišta, střídající se úvodní fotky (podle principu gjkt.cz) a data z dnešního webu (INVENTURA-dnesniho-webu.md), zbytek = verze 5.
          Pořadí: úvod + dlaždice → Co nás čeká → Z dění ve škole → Zápis (sezónně) → Co u nás děti dostanou → Co dělat, když… → Kontakt -->
     <!-- VERZE 5 (6. 12. 2026): úvod + dlaždice → Co nás čeká → Z dění ve škole → Co dělat, když… → Zápis (sezónně) → Proč k nám → Kontakt -->
@@ -3068,36 +3017,36 @@
       <div class="hero__media slides" role="region" aria-roledescription="prezentace" aria-label="Úvodní fotky">
         <button class="slides__pause" type="button" title="Pozastavit střídání fotek"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg><span class="sr-only6">Pozastavit střídání fotek</span></button>
         <div class="slides__track" aria-live="off">
-            <div class="slide slide--oranzova is-active" role="group" aria-roledescription="snímek" aria-label="1 z 5: Evropa">
-              <img class="hero__img" src="../foto/erasmus.jpg" alt="Žáci na pobřeží u La Ciotat při setkání Erasmus+" width="1920" height="1440" fetchpriority="high" style="object-position: center 78%">
-              <div class="slide__wrap"><div class="container">
-                <p class="slide__label"><span class="slide__word">Evropa</span> <span class="slide__sub">Erasmus+ a výměnné pobyty</span></p>
-              </div></div>
-            </div>
-            <div class="slide slide--modra slide--dole" role="group" aria-roledescription="snímek" aria-label="2 z 5: Sport">
-              <img class="hero__img" src="../foto/florbal.jpg" alt="Florbalový tým školy v dresech v tělocvičně" width="1920" height="1440" fetchpriority="low" style="object-position: center 24%">
-              <div class="slide__wrap"><div class="container">
-                <p class="slide__label"><span class="slide__word">Sport</span> <span class="slide__sub">florbal, atletika, plavání</span></p>
-              </div></div>
-            </div>
-            <div class="slide slide--fialova slide--dole" role="group" aria-roledescription="snímek" aria-label="3 z 5: Kroužky">
-              <img class="hero__img" src="../foto/keramika.jpg" alt="Žákyně modeluje z hlíny na kroužku keramiky" width="800" height="600" fetchpriority="low" style="object-position: center 8%">
-              <div class="slide__wrap"><div class="container">
-                <p class="slide__label"><span class="slide__word">Kroužky</span> <span class="slide__sub">keramika, šachy a další</span></p>
-              </div></div>
-            </div>
-            <div class="slide slide--oranzova slide--dole" role="group" aria-roledescription="snímek" aria-label="4 z 5: Akce školy">
-              <img class="hero__img" src="../foto/ples.jpg" alt="Žáci ve společenském oblečení na školním plese" width="1690" height="1267" fetchpriority="low" style="object-position: center 42%">
-              <div class="slide__wrap"><div class="container">
-                <p class="slide__label"><span class="slide__word">Akce školy</span> <span class="slide__sub">školní ples, Mikulášské dopoledne</span></p>
-              </div></div>
-            </div>
-            <div class="slide slide--fialova" role="group" aria-roledescription="snímek" aria-label="5 z 5: Podpora">
-              <img class="hero__img" src="../foto/knihovna.jpg" alt="Žákyně pracují ve skupině ve školní knihovně" width="1920" height="1440" fetchpriority="low" style="object-position: center 30%">
-              <div class="slide__wrap"><div class="container">
-                <p class="slide__label"><span class="slide__word">Podpora</span> <span class="slide__sub">pro každého žáka</span></p>
-              </div></div>
-            </div>
+          <div class="slide slide--fialova is-active" role="group" aria-roledescription="snímek" aria-label="1 z 5: Podpora">
+            <img class="hero__img" src="https://www.zssnp.cz/files/publishing/img_4138_2718.jpg" alt="Žákyně pracují ve skupině ve školní knihovně" width="4032" height="3024" fetchpriority="high">
+            <div class="slide__wrap"><div class="container">
+              <p class="slide__label"><span class="slide__word">Podpora</span> <span class="slide__sub">pro každého žáka</span></p>
+            </div></div>
+          </div>
+          <div class="slide slide--oranzova" role="group" aria-roledescription="snímek" aria-label="2 z 5: Evropa">
+            <img class="hero__img" src="https://www.zssnp.cz/files/publishing/1000078881_3153.jpg" alt="Žáci na pobřeží u La Ciotat při setkání Erasmus+" width="2048" height="1536" decoding="async" style="object-position: center 80%">
+            <div class="slide__wrap"><div class="container">
+              <p class="slide__label"><span class="slide__word">Evropa</span> <span class="slide__sub">Erasmus+ a výměnné pobyty</span></p>
+            </div></div>
+          </div>
+          <div class="slide slide--modra" role="group" aria-roledescription="snímek" aria-label="3 z 5: Sport">
+            <img class="hero__img" src="https://www.zssnp.cz/files/publishing/img_9002_3157.jpeg" alt="Florbalový tým školy v dresech ve sportovní hale" width="5712" height="4284" decoding="async" style="object-position: center 20%">
+            <div class="slide__wrap"><div class="container">
+              <p class="slide__label"><span class="slide__word">Sport</span> <span class="slide__sub">florbal, atletika, plavání</span></p>
+            </div></div>
+          </div>
+          <div class="slide slide--fialova" role="group" aria-roledescription="snímek" aria-label="4 z 5: Kroužky">
+            <img class="hero__img" src="https://www.zssnp.cz/files/gallery/keramika-2021/4.jpg" alt="Žákyně modeluje z hlíny na kroužku keramiky" width="800" height="600" decoding="async">
+            <div class="slide__wrap"><div class="container">
+              <p class="slide__label"><span class="slide__word">Kroužky</span> <span class="slide__sub">keramika, šachy a další</span></p>
+            </div></div>
+          </div>
+          <div class="slide slide--oranzova" role="group" aria-roledescription="snímek" aria-label="5 z 5: Akce školy">
+            <img class="hero__img" src="https://www.zssnp.cz/files/tinymce/Akce%20%C5%A1koly/Nov%C3%A1%20slo%C5%BEka/9bed9518-e0be-461b-9588-a8c8cf84ad84.JPG" alt="Žáci ve společenském oblečení na školním plese" width="1690" height="1267" decoding="async">
+            <div class="slide__wrap"><div class="container">
+              <p class="slide__label"><span class="slide__word">Akce školy</span> <span class="slide__sub">školní ples, Mikulášské dopoledne</span></p>
+            </div></div>
+          </div>
         </div>
       </div>
 
@@ -3170,6 +3119,16 @@
         </div>
 
         <ol class="upcoming">
+          <li class="event">
+            <div class="event__when">
+              <span class="event__weekday">úterý</span>
+              <time class="event__date" datetime="2026-12-22">22.&nbsp;12.</time>
+            </div>
+            <div>
+              <p class="event__title"><a class="howto__link" href="https://www.zssnp.cz/skolni-druzina/provoz-sd-22-12-2026">Družina jen do 15:00</a></p>
+              <p class="event__who">Vyzvedávání <span class="nb">12:00–15:00</span></p>
+            </div>
+          </li>
 
           <li class="event event--holiday">
             <div class="event__when">
@@ -3194,16 +3153,6 @@
             </div>
           </li>
 
-          <li class="event event--zapis">
-            <div class="event__when">
-              <span class="event__weekday">pondělí</span>
-              <time class="event__date" datetime="2027-01-25">25.&nbsp;1.</time>
-            </div>
-            <div>
-              <p class="event__title"><a class="howto__link" href="https://www.zssnp.cz/pro-budouci-zaky/zapis-do-1-trid-pro-skolni-rok-2027-2028">Elektronický zápis</a></p>
-              <p class="event__who">Formulář od <span class="nb">9:00</span></p>
-            </div>
-          </li>
           <li class="event event--class">
             <div class="event__when">
               <span class="event__weekday">středa</span>
@@ -3261,9 +3210,9 @@
               <div class="feature__media">
                 <img
                   class="feature__img"
-                  src="../foto/erasmus-clanek.jpg"
+                  src="https://www.zssnp.cz/files/publishing/1000078881_3153.jpg"
                   alt="Žáci na pobřeží u La Ciotat při setkání Erasmus+"
-                  width="1100" height="825"
+                  width="2048" height="1536"
                   loading="lazy"
                 >
               </div>
@@ -3288,14 +3237,14 @@
           <div>
             <ul class="news-list">
               <li class="news-list__item">
-                <!-- Článek ze zssnp.cz/aktuality-v-nasi-skole/florbalove-okresni-semifinale-6-7-trid-2026-2027 -->
-                <a class="news-row" href="https://www.zssnp.cz/aktuality-v-nasi-skole/florbalove-okresni-semifinale-6-7-trid-2026-2027" data-perex="V&nbsp;pátek 13.&nbsp;11.&nbsp;2026 se výběr žáků 6.–7.&nbsp;tříd zúčastnil okresního semifinále ve florbale ve Smiřicích. Družstvo skončilo na 4.&nbsp;místě.">
+                <!-- Ilustrační fotka z vánočních dílniček 12. 12. 2024 -->
+                <a class="news-row" href="https://www.zssnp.cz/aktuality-v-nasi-skole/vanocni-odpoledne-na-zs-snp" data-perex="Čtvrtek 3.&nbsp;prosince 2026: v&nbsp;16:00 vánoční jarmark ve školní jídelně, v&nbsp;17:00 vystoupení dětí v&nbsp;tělocvičně. Dobrovolné vstupné půjde na nové knihy do školní knihovny.">
                   <div class="news-row__media">
-                    <img class="news-row__img" src="../foto/florbal-clanek.jpg" alt="" width="1100" height="825" loading="lazy">
+                    <img class="news-row__img news-card__img--top" src="https://www.zssnp.cz/files/tinymce/aktuality/V%C3%A1no%C4%8Dn%C3%AD%20d%C3%ADlni%C4%8Dky%20pro%20rodi%C4%8De%20s%20d%C4%9Btmi%20prosinec%202024/IMG_3203.jpg" alt="" width="480" height="640" loading="lazy">
                   </div>
                   <div>
-                    <span class="news-card__tag">Sport · <time datetime="2026-11-13">13.&nbsp;11.&nbsp;2026</time></span>
-                    <h3 class="news-row__title">Florbalové okresní semifinále 6.–7.&nbsp;tříd</h3>
+                    <span class="news-card__tag">Pozvánka · <time datetime="2026-12-03">3.&nbsp;12.&nbsp;2026</time></span>
+                    <h3 class="news-row__title">Vánoční odpoledne na ZŠ&nbsp;SNP</h3>
                   </div>
                 </a>
               </li>
@@ -3303,7 +3252,7 @@
                 <!-- Ilustrační fotka z galerie Pasování prvňáčků na čtenáře 2021 -->
                 <a class="news-row" href="https://www.zssnp.cz/predskolacek-2026-2027" data-perex="První lekce ve středu 13.&nbsp;ledna 2027 v&nbsp;16:00 v&nbsp;pavilonu 1.&nbsp;stupně (třída 3.C). Sraz v&nbsp;15:55 před hlavním vchodem školy.">
                   <div class="news-row__media">
-                    <img class="news-row__img" src="../foto/predskolacek.jpg" alt="" width="800" height="600" loading="lazy">
+                    <img class="news-row__img" src="https://www.zssnp.cz/files/gallery/pasovani-prvnacku-na-ctenare-2021/20211105_084031.jpg" alt="" width="800" height="600" loading="lazy">
                   </div>
                   <div>
                     <span class="news-card__tag">1.&nbsp;stupeň</span>
@@ -3312,14 +3261,14 @@
                 </a>
               </li>
               <li class="news-list__item">
-                <!-- Článek ze zssnp.cz/aktuality-v-nasi-skole/sportovni-den-s-mestskou-policii-2026 -->
-                <a class="news-row" href="https://www.zssnp.cz/aktuality-v-nasi-skole/sportovni-den-s-mestskou-policii-2026" data-perex="Ve středu 23.&nbsp;9.&nbsp;2026 naši žáci soutěžili u&nbsp;Stříbrného rybníka na trati dlouhé asi 1,5&nbsp;km. Starší žáci vybojovali 2.&nbsp;místo, mladší 3.&nbsp;místo.">
+                <!-- Článek ze zssnp.cz/aktuality-v-nasi-skole/florbalove-okresni-semifinale-8-9-trid-2026-2027 -->
+                <a class="news-row" href="https://www.zssnp.cz/aktuality-v-nasi-skole/florbalove-okresni-semifinale-8-9-trid-2026-2027" data-perex="V&nbsp;pátek 23.&nbsp;10.&nbsp;2026 se výběr žáků 8.–9.&nbsp;tříd zúčastnil okresního semifinále ve florbale v&nbsp;Předměřicích nad Labem. Družstvo skončilo na 3.&nbsp;místě.">
                   <div class="news-row__media">
-                    <img class="news-row__img" src="../foto/sportovni-den.jpg" alt="" width="1100" height="825" loading="lazy">
+                    <img class="news-row__img" src="https://www.zssnp.cz/files/publishing/img_9002_3157.jpeg" alt="" width="5712" height="4284" loading="lazy">
                   </div>
                   <div>
-                    <span class="news-card__tag">Sport · <time datetime="2026-09-30">30.&nbsp;9.&nbsp;2026</time></span>
-                    <h3 class="news-row__title">Sportovní den s&nbsp;Městskou policií</h3>
+                    <span class="news-card__tag">Sport · <time datetime="2026-10-27">27.&nbsp;10.&nbsp;2026</time></span>
+                    <h3 class="news-row__title">Florbalové okresní semifinále 8.–9.&nbsp;tříd</h3>
                   </div>
                 </a>
               </li>
@@ -3333,16 +3282,16 @@
         <!-- Pás 4 fotek z galerie: vybírá se v systému, ne ručně v kódu -->
         <div class="photo-strip">
           <figure class="photo-strip__item">
-            <img class="photo-strip__img" src="../foto/kytara.jpg" alt="Hudební výchova s kytarou" width="900" height="507" loading="lazy">
+            <img class="photo-strip__img" src="https://www.zssnp.cz/files/publishing/p1320944_2738.JPG" alt="Hudební výchova s kytarou" width="5472" height="3080" loading="lazy">
           </figure>
           <figure class="photo-strip__item">
-            <img class="photo-strip__img" src="../foto/orientacni-beh.jpg" alt="Žáci na závodě v orientačním běhu" width="900" height="675" loading="lazy">
+            <img class="photo-strip__img" src="https://www.zssnp.cz/files/publishing/f08a2df0-f5be-4363-8bca-b1a7016e062c_3140.jpeg" alt="Žáci na závodě v orientačním běhu" width="1600" height="1200" loading="lazy">
           </figure>
           <figure class="photo-strip__item">
-            <img class="photo-strip__img" src="../foto/trida.jpg" alt="Třída při výuce" width="900" height="675" loading="lazy">
+            <img class="photo-strip__img" src="https://www.zssnp.cz/files/publishing/1709749459588_2759.jpg" alt="Třída při výuce" width="4000" height="3000" loading="lazy">
           </figure>
           <figure class="photo-strip__item">
-            <img class="photo-strip__img" src="../foto/tabule.jpg" alt="Výuka u interaktivní tabule" width="900" height="675" loading="lazy">
+            <img class="photo-strip__img" src="https://www.zssnp.cz/files/publishing/4086f6d9-1f0c-4a92-9e17-ef68089b3b34_2867.JPG" alt="Výuka u interaktivní tabule" width="1600" height="1200" loading="lazy">
           </figure>
         </div>
         <div class="photo-strip__footer">
