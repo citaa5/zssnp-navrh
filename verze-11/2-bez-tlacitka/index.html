@@ -2650,14 +2650,22 @@
       /* v hlavičce je na mobilu místo jen na „tř. SNP 694“ → celý název je jednou nad větou */
       .hero__card h1 { position: static; width: auto; height: auto; margin: 0 0 8px; overflow: visible; clip: auto; white-space: normal; font-size: 1rem; font-weight: 600; line-height: 1.35; letter-spacing: 0; color: var(--color-text); }
     }
-    /* Sport: text ve fotce jako ostatní, tým co největší a celý i s brankářem (Filip 1. 1. 2027); okraje viz siroka_florbal.py */
-    .slide--tym .hero__img { position: absolute; top: calc((100% - 80px) * -.2609); left: 59%; width: auto; height: calc((100% - 80px) * 2.1739); min-width: 104%; max-width: none; transform: translateX(-54.3%); object-fit: cover; }
+    /* Sport: florbalisté a na široké obrazovce vedle nich volejbalistky, nic se neroztahuje (Filip 1. 1. 2027) */
+    .tym__druha { display: none !important; }
+    @media (min-width: 721px) {
+      .hero--a .hero__media { container-type: size; }
+      .slide--tym .hero__img { position: absolute; top: calc((100% - 80px) * -.2609); left: 0; width: auto; height: calc((100% - 80px) * 1.7391); min-width: 100%; max-width: none; object-fit: cover; object-position: 50% 15% !important; }
+      @container (min-aspect-ratio: 2.2) {
+        .slide--tym .hero__img { min-width: 0; }
+        .slide--tym .tym__druha { display: block !important; top: 0; left: calc((100cqh - 80px) * 1.913); width: calc(100% - (100cqh - 80px) * 1.913); height: 100%; border-left: 6px solid #fff; object-position: 50% 75% !important; }
+      }
+    }
     @media (min-width: 961px) {   /* vyšší fotka, místo z bílé karty, ať dlaždice zůstanou na první obrazovce */
       .hero--a .hero__media { height: calc(100vh - 20.5rem + 16px); min-height: 460px; }
       .hero__card { padding-top: 1.375rem; padding-bottom: 1.375rem; }
     }
-    @media (min-width: 721px) and (max-width: 960px) { .slide--tym .hero__img { left: 68%; min-width: 125%; } .slide--tym .slide__wrap, .slide:has([src*="krouzek-"]) .slide__wrap { align-items: flex-end; padding: 0 0 1.25rem; } }   /* štítek dole, ať nezakrývá obličeje */
-    @media (max-width: 720px) { .hero--a .hero__media { height: 370px; max-height: none; } .slide--tym .hero__img { top: 0; left: 50%; height: 100%; } }
+    @media (min-width: 721px) and (max-width: 960px) { .slide--tym .slide__wrap, .slide:has([src*="krouzek-"]) .slide__wrap { align-items: flex-end; padding: 0 0 1.25rem; } }   /* štítek dole, ať nezakrývá obličeje */
+    @media (max-width: 720px) { .hero--a .hero__media { height: 370px; max-height: none; } .slide--tym .hero__img { position: absolute; top: 0; left: 50%; width: auto; height: 100%; min-width: 104%; max-width: none; transform: translateX(-54.9%); object-fit: cover; } }
     /* Kroužky: vidět je vždy od zvednuté ruky po lavičku, dívka vedle štítku */
     @media (min-width: 721px) { .slide .hero__img[src*="krouzek-"] { position: absolute; top: calc((100% - 80px) * -.21875); height: calc((100% - 80px) * 1.7969); width: auto; max-width: none; object-fit: cover; object-position: 50% 37%; } }
     @media (min-width: 1241px) { .slide .hero__img[src*="krouzek-"] { left: auto; right: 0; min-width: 100%; } }
@@ -3362,7 +3370,7 @@
               </div></div>
             </div>
             <div class="slide slide--modra slide--dole slide--tym" role="group" aria-roledescription="snímek" aria-label="3 z 6: Sport">
-              <img class="hero__img" src="../foto/florbal-siroka.jpg" alt="Florbalový tým školy v dresech v tělocvičně" width="4113" height="1620" fetchpriority="low" style="object-position: center 24%">
+              <picture><source media="(max-width: 720px)" srcset="../foto/florbal-siroka.jpg"><img class="hero__img" src="../foto/florbal-tym.jpg" alt="Florbalový tým školy v dresech v tělocvičně" width="2065" height="1440" fetchpriority="low" style="object-position: center 24%"></picture><img class="hero__img tym__druha" src="../foto/volejbal.jpg" alt="Volejbalový tým dívek v modrých dresech" width="1482" height="1512" loading="lazy">
               <div class="slide__wrap"><div class="container">
                 <p class="slide__label"><span class="slide__word">Sport</span> <span class="slide__sub">lyžařská&nbsp;škola, florbal, <br class="zlom11">atletika, volejbal</span></p>
               </div></div>
