@@ -2650,6 +2650,12 @@
       /* v hlavičce je na mobilu místo jen na „tř. SNP 694“ → celý název je jednou nad větou */
       .hero__card h1 { position: static; width: auto; height: auto; margin: 0 0 8px; overflow: visible; clip: auto; white-space: normal; font-size: 1rem; font-weight: 600; line-height: 1.35; letter-spacing: 0; color: var(--color-text); }
     }
+    /* druhý jazyk na snímku Jazyky */
+    .jazyky11 { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .jazyky11 > span:not(.sr-only6) { padding: 3px 12px; border-radius: 999px; background: var(--color-navy); color: #fff; font-size: 1rem; font-weight: 600; line-height: 1.4; }
+    @media (max-width: 720px), (max-height: 760px) { .jazyky11 { margin-top: 5px; gap: 5px; } .jazyky11 > span:not(.sr-only6) { padding: 2px 10px; font-size: .875rem; } }
+    @media (min-width: 721px) and (max-width: 767px) { .slide__label:has(.jazyky11) { max-width: 420px; } }
+    @media (max-width: 720px) { .zlom11 { display: none; } }   /* Sport na počítači dva řádky, ať štítek nezakrývá obličeje */
     /* jazyky pod jedním tlačítkem */
     .topbar6 { z-index: 110; }   /* nabídka jazyků nad hlavičkou */
     .jazyk11 { position: relative; margin-left: 8px; padding-left: 8px; border-left: 1px solid rgba(255, 255, 255, .35); }
@@ -3331,7 +3337,7 @@
             <div class="slide slide--modra slide--dole is-active" role="group" aria-roledescription="snímek" aria-label="1 z 6: Jazyky">
               <img class="hero__img" src="../foto/jazyky.jpg" alt="Žákyně na besedě v angličtině mezi regály s anglickými knihami" width="1920" height="1440" fetchpriority="high" style="object-position: center 58%">
               <div class="slide__wrap"><div class="container">
-                <p class="slide__label"><span class="slide__word">Jazyky</span> <span class="slide__sub">rodilí mluvčí, mezinárodní&nbsp;zkoušky, předměty&nbsp;v&nbsp;angličtině</span></p>
+                <p class="slide__label"><span class="slide__word">Jazyky</span> <span class="slide__sub">mezinárodní&nbsp;zkoušky, jazykové&nbsp;soutěže, zájezdy</span> <span class="jazyky11"><span class="sr-only6">Druhý jazyk: </span><span>španělština</span> <span>němčina</span> <span>francouzština</span></span></p>
               </div></div>
             </div>
             <div class="slide slide--oranzova" role="group" aria-roledescription="snímek" aria-label="2 z 6: Evropa">
@@ -3343,25 +3349,25 @@
             <div class="slide slide--modra slide--dole" role="group" aria-roledescription="snímek" aria-label="3 z 6: Sport">
               <img class="hero__img" src="../foto/florbal.jpg" alt="Florbalový tým školy v dresech v tělocvičně" width="1920" height="1440" fetchpriority="low" style="object-position: center 24%">
               <div class="slide__wrap"><div class="container">
-                <p class="slide__label"><span class="slide__word">Sport</span> <span class="slide__sub">florbal, atletika, plavání</span></p>
+                <p class="slide__label"><span class="slide__word">Sport</span> <span class="slide__sub">lyžařská&nbsp;škola, florbal, <br class="zlom11">atletika, volejbal</span></p>
               </div></div>
             </div>
             <div class="slide slide--fialova slide--dole" role="group" aria-roledescription="snímek" aria-label="4 z 6: Kroužky">
               <img class="hero__img" src="../foto/keramika.jpg" alt="Žákyně modeluje z hlíny na kroužku keramiky" width="800" height="600" fetchpriority="low" style="object-position: center 8%">
               <div class="slide__wrap"><div class="container">
-                <p class="slide__label"><span class="slide__word">Kroužky</span> <span class="slide__sub">keramika, šachy a další</span></p>
+                <p class="slide__label"><span class="slide__word">Kroužky</span> <span class="slide__sub">atletika, keramika, Minecraft a&nbsp;další</span></p>
               </div></div>
             </div>
             <div class="slide slide--oranzova slide--dole" role="group" aria-roledescription="snímek" aria-label="5 z 6: Akce školy">
               <img class="hero__img" src="../foto/ples.jpg" alt="Žáci ve společenském oblečení na školním plese" width="1690" height="1267" fetchpriority="low" style="object-position: center 42%">
               <div class="slide__wrap"><div class="container">
-                <p class="slide__label"><span class="slide__word">Akce školy</span> <span class="slide__sub">školní ples, Mikulášské dopoledne</span></p>
+                <p class="slide__label"><span class="slide__word">Akce školy</span> <span class="slide__sub">školní&nbsp;ples, odpoledne pro&nbsp;rodiče, závěrečná&nbsp;akademie 9.&nbsp;ročníků</span></p>
               </div></div>
             </div>
             <div class="slide slide--fialova" role="group" aria-roledescription="snímek" aria-label="6 z 6: Podpora">
               <img class="hero__img" src="../foto/knihovna.jpg" alt="Žákyně při společném čtení v angličtině" width="1920" height="1440" fetchpriority="low" style="object-position: center 30%">
               <div class="slide__wrap"><div class="container">
-                <p class="slide__label"><span class="slide__word">Podpora</span> <span class="slide__sub">pro každého žáka</span></p>
+                <p class="slide__label"><span class="slide__word">Podpora</span> <span class="slide__sub">školní&nbsp;psycholog, asistenti, příprava na&nbsp;přijímací&nbsp;zkoušky, čeština pro&nbsp;cizince</span></p>
               </div></div>
             </div>
         </div>
